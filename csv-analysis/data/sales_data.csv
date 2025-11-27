@@ -1,0 +1,1001 @@
+sale_id,date,customer_id,product,category,region,quantity,unit_price,total_amount,discount,final_amount
+SALE_000000,2023-04-23,Customer_097,Keyboard,Accessories,East,1,107.95,107.95,0.0,107.95
+SALE_000001,2024-07-26,Customer_077,Router,Networking,North,1,111.27,111.27,14.99,96.28
+SALE_000002,2024-08-22,Customer_025,RAM,Components,North,3,207.11,621.33,0.0,621.33
+SALE_000003,2024-03-22,Customer_023,Keyboard,Accessories,South,1,149.69,149.69,0.0,149.69
+SALE_000004,2024-01-21,Customer_088,Keyboard,Accessories,Central,5,87.04,435.2,128.76,306.44
+SALE_000005,2023-10-29,Customer_046,Printer,Office,South,1,169.63,169.63,25.43,144.2
+SALE_000006,2024-02-08,Customer_016,Webcam,Accessories,South,10,110.15,1101.5,0.0,1101.5
+SALE_000007,2024-12-18,Customer_034,Graphics Card,Components,South,6,148.78,892.68,67.25,825.43
+SALE_000008,2023-01-04,Customer_019,Router,Networking,East,3,158.21,474.63,0.0,474.63
+SALE_000009,2024-11-03,Customer_095,Monitor,Electronics,East,1,761.88,761.88,207.54,554.34
+SALE_000010,2023-09-04,Customer_085,Webcam,Accessories,East,10,55.58,555.8,49.8,506.0
+SALE_000011,2024-04-20,Customer_078,Tablet,Electronics,North,10,554.82,5548.2,0.0,5548.2
+SALE_000012,2023-02-06,Customer_006,RAM,Components,South,10,251.86,2518.6,0.0,2518.6
+SALE_000013,2023-08-09,Customer_004,Printer,Office,East,10,434.82,4348.2,0.0,4348.2
+SALE_000014,2024-02-13,Customer_095,Printer,Office,South,2,233.11,466.22,0.0,466.22
+SALE_000015,2023-01-27,Customer_087,USB Drive,Storage,North,1,199.73,199.73,0.0,199.73
+SALE_000016,2023-11-12,Customer_044,Keyboard,Accessories,West,9,139.46,1255.14,0.0,1255.14
+SALE_000017,2024-02-21,Customer_020,Monitor,Electronics,Central,8,1814.06,14512.48,0.0,14512.48
+SALE_000018,2023-12-13,Customer_003,RAM,Components,South,6,128.34,770.04,180.95,589.09
+SALE_000019,2023-06-23,Customer_077,SSD,Storage,East,8,62.72,501.76,0.0,501.76
+SALE_000020,2023-03-05,Customer_054,SSD,Storage,North,2,95.49,190.98,0.0,190.98
+SALE_000021,2024-08-28,Customer_096,Mouse,Accessories,Central,4,105.07,420.28,0.0,420.28
+SALE_000022,2024-07-30,Customer_013,Mouse,Accessories,South,6,110.82,664.92,156.16,508.76
+SALE_000023,2023-10-30,Customer_026,RAM,Components,Central,6,457.75,2746.5,0.0,2746.5
+SALE_000024,2023-10-14,Customer_061,Headphones,Audio,East,3,74.83,224.49,20.9,203.59
+SALE_000025,2024-08-25,Customer_035,Tablet,Electronics,West,2,1876.19,3752.38,0.0,3752.38
+SALE_000026,2023-12-11,Customer_020,Graphics Card,Components,South,6,92.92,557.52,0.0,557.52
+SALE_000027,2023-07-06,Customer_077,Graphics Card,Components,North,6,288.98,1733.88,53.09,1680.79
+SALE_000028,2024-06-19,Customer_091,RAM,Components,North,3,235.68,707.04,0.0,707.04
+SALE_000029,2024-11-16,Customer_094,Laptop,Electronics,West,7,1719.93,12039.51,0.0,12039.51
+SALE_000030,2024-03-10,Customer_036,Motherboard,Components,North,5,301.23,1506.15,0.0,1506.15
+SALE_000031,2024-08-20,Customer_005,Smartphone,Electronics,East,4,2097.96,8391.84,1913.51,6478.33
+SALE_000032,2023-11-05,Customer_057,Graphics Card,Components,West,9,196.17,1765.53,0.0,1765.53
+SALE_000033,2024-07-02,Customer_071,Keyboard,Accessories,North,3,123.08,369.24,15.83,353.41
+SALE_000034,2023-06-06,Customer_006,Tablet,Electronics,South,3,632.94,1898.82,0.0,1898.82
+SALE_000035,2023-10-23,Customer_087,Laptop,Electronics,North,6,665.41,3992.46,0.0,3992.46
+SALE_000036,2024-06-19,Customer_021,Router,Networking,North,10,166.89,1668.9,0.0,1668.9
+SALE_000037,2023-01-18,Customer_029,SSD,Storage,West,9,139.03,1251.27,0.0,1251.27
+SALE_000038,2024-06-01,Customer_042,Mouse,Accessories,South,8,71.74,573.92,0.0,573.92
+SALE_000039,2023-03-21,Customer_095,Tablet,Electronics,West,1,574.75,574.75,95.96,478.79
+SALE_000040,2023-04-11,Customer_026,Power Supply,Components,North,5,175.74,878.7,0.0,878.7
+SALE_000041,2023-06-16,Customer_011,Monitor,Electronics,South,6,1424.74,8548.44,0.0,8548.44
+SALE_000042,2023-11-13,Customer_018,USB Drive,Storage,North,6,72.88,437.28,0.0,437.28
+SALE_000043,2023-09-24,Customer_028,Motherboard,Components,Central,6,130.56,783.36,0.0,783.36
+SALE_000044,2023-12-02,Customer_033,Case,Components,East,8,55.66,445.28,0.0,445.28
+SALE_000045,2024-02-29,Customer_092,USB Drive,Storage,West,2,80.46,160.92,13.7,147.22
+SALE_000046,2023-03-13,Customer_041,Printer,Office,North,6,412.11,2472.66,0.0,2472.66
+SALE_000047,2024-03-05,Customer_008,Graphics Card,Components,East,2,199.15,398.3,0.0,398.3
+SALE_000048,2023-08-20,Customer_099,Tablet,Electronics,Central,1,1760.63,1760.63,0.0,1760.63
+SALE_000049,2024-05-25,Customer_014,Router,Networking,South,5,196.76,983.8,0.0,983.8
+SALE_000050,2024-04-12,Customer_029,Mouse,Accessories,South,4,35.66,142.64,0.0,142.64
+SALE_000051,2023-08-28,Customer_076,Laptop,Electronics,South,3,1617.98,4853.94,0.0,4853.94
+SALE_000052,2023-06-30,Customer_099,Router,Networking,South,3,162.2,486.6,0.0,486.6
+SALE_000053,2023-06-16,Customer_056,RAM,Components,North,4,187.78,751.12,0.0,751.12
+SALE_000054,2023-10-19,Customer_021,Smartphone,Electronics,East,5,1887.04,9435.2,0.0,9435.2
+SALE_000055,2024-03-14,Customer_068,SSD,Storage,Central,3,113.16,339.48,0.0,339.48
+SALE_000056,2024-07-01,Customer_029,Tablet,Electronics,North,6,2072.84,12437.04,0.0,12437.04
+SALE_000057,2024-07-03,Customer_045,Router,Networking,North,5,193.8,969.0,0.0,969.0
+SALE_000058,2024-02-25,Customer_017,RAM,Components,West,2,323.4,646.8,0.0,646.8
+SALE_000059,2023-03-06,Customer_089,Case,Components,West,8,263.42,2107.36,565.6,1541.76
+SALE_000060,2023-01-30,Customer_092,Graphics Card,Components,South,4,425.57,1702.28,0.0,1702.28
+SALE_000061,2024-11-22,Customer_083,Monitor,Electronics,West,5,1729.59,8647.95,0.0,8647.95
+SALE_000062,2024-11-06,Customer_090,Smartphone,Electronics,Central,9,598.19,5383.71,0.0,5383.71
+SALE_000063,2023-06-08,Customer_094,Mouse,Accessories,Central,3,76.75,230.25,0.0,230.25
+SALE_000064,2023-06-17,Customer_014,Smartphone,Electronics,North,6,1384.23,8305.38,0.0,8305.38
+SALE_000065,2023-08-11,Customer_024,Monitor,Electronics,South,9,294.84,2653.56,192.93,2460.63
+SALE_000066,2023-05-06,Customer_044,Power Supply,Components,West,5,114.73,573.65,126.03,447.62
+SALE_000067,2024-08-09,Customer_014,USB Drive,Storage,Central,9,109.18,982.62,0.0,982.62
+SALE_000068,2024-06-29,Customer_027,Mouse,Accessories,North,9,127.24,1145.16,0.0,1145.16
+SALE_000069,2024-08-17,Customer_075,External HDD,Storage,West,2,253.17,506.34,0.0,506.34
+SALE_000070,2023-01-15,Customer_084,Power Supply,Components,South,4,93.17,372.68,0.0,372.68
+SALE_000071,2024-12-13,Customer_081,Headphones,Audio,East,4,91.87,367.48,0.0,367.48
+SALE_000072,2024-08-11,Customer_087,External HDD,Storage,Central,1,206.03,206.03,57.53,148.5
+SALE_000073,2024-08-18,Customer_008,RAM,Components,South,7,242.65,1698.55,0.0,1698.55
+SALE_000074,2024-07-27,Customer_022,Power Supply,Components,South,9,336.83,3031.47,0.0,3031.47
+SALE_000075,2023-05-03,Customer_085,Tablet,Electronics,East,5,1055.96,5279.8,543.44,4736.36
+SALE_000076,2024-08-13,Customer_041,Mouse,Accessories,West,3,125.48,376.44,0.0,376.44
+SALE_000077,2024-03-22,Customer_073,Case,Components,South,1,333.27,333.27,0.0,333.27
+SALE_000078,2023-02-28,Customer_011,Router,Networking,South,9,95.66,860.94,0.0,860.94
+SALE_000079,2024-07-21,Customer_096,USB Drive,Storage,North,9,65.26,587.34,0.0,587.34
+SALE_000080,2024-08-08,Customer_057,USB Drive,Storage,North,8,172.5,1380.0,0.0,1380.0
+SALE_000081,2023-11-28,Customer_075,Mouse,Accessories,West,4,41.14,164.56,0.0,164.56
+SALE_000082,2023-12-31,Customer_094,RAM,Components,North,10,69.09,690.9,0.0,690.9
+SALE_000083,2023-08-05,Customer_081,Headphones,Audio,Central,9,196.56,1769.04,342.68,1426.36
+SALE_000084,2023-02-19,Customer_084,Tablet,Electronics,Central,2,337.23,674.46,0.0,674.46
+SALE_000085,2023-08-23,Customer_072,Smartphone,Electronics,East,2,1347.41,2694.82,0.0,2694.82
+SALE_000086,2023-08-31,Customer_012,Graphics Card,Components,North,10,284.63,2846.3,0.0,2846.3
+SALE_000087,2023-03-10,Customer_037,Motherboard,Components,West,10,50.83,508.3,73.24,435.06
+SALE_000088,2023-09-25,Customer_063,Graphics Card,Components,South,8,153.74,1229.92,212.49,1017.43
+SALE_000089,2024-03-04,Customer_065,Headphones,Audio,South,5,162.99,814.95,0.0,814.95
+SALE_000090,2024-06-07,Customer_041,Mouse,Accessories,North,5,55.36,276.8,0.0,276.8
+SALE_000091,2023-08-05,Customer_076,Motherboard,Components,North,10,201.16,2011.6,416.95,1594.65
+SALE_000092,2023-01-05,Customer_064,USB Drive,Storage,Central,2,62.33,124.66,0.0,124.66
+SALE_000093,2024-01-04,Customer_026,SSD,Storage,South,4,70.3,281.2,0.0,281.2
+SALE_000094,2024-07-30,Customer_066,Headphones,Audio,West,6,146.63,879.78,0.0,879.78
+SALE_000095,2024-11-03,Customer_029,Graphics Card,Components,South,1,232.63,232.63,0.0,232.63
+SALE_000096,2024-06-14,Customer_032,Headphones,Audio,West,10,51.39,513.9,0.0,513.9
+SALE_000097,2024-06-14,Customer_077,Webcam,Accessories,East,2,102.57,205.14,0.0,205.14
+SALE_000098,2024-05-31,Customer_064,Mouse,Accessories,West,3,110.61,331.83,0.0,331.83
+SALE_000099,2024-06-28,Customer_063,External HDD,Storage,North,8,253.53,2028.24,0.0,2028.24
+SALE_000100,2024-03-09,Customer_014,Monitor,Electronics,South,1,1038.53,1038.53,0.0,1038.53
+SALE_000101,2024-02-21,Customer_017,Case,Components,West,9,210.99,1898.91,0.0,1898.91
+SALE_000102,2023-01-04,Customer_018,Printer,Office,East,5,135.09,675.45,0.0,675.45
+SALE_000103,2023-11-30,Customer_061,Smartphone,Electronics,North,5,1960.93,9804.65,0.0,9804.65
+SALE_000104,2023-12-09,Customer_066,Case,Components,South,5,314.33,1571.65,0.0,1571.65
+SALE_000105,2024-11-11,Customer_024,Smartphone,Electronics,East,10,1563.37,15633.7,0.0,15633.7
+SALE_000106,2023-01-18,Customer_011,Case,Components,East,1,81.53,81.53,0.0,81.53
+SALE_000107,2023-05-15,Customer_064,Mouse,Accessories,North,4,20.23,80.92,0.0,80.92
+SALE_000108,2023-10-16,Customer_030,Laptop,Electronics,East,5,327.44,1637.2,0.0,1637.2
+SALE_000109,2024-02-20,Customer_036,SSD,Storage,North,5,54.05,270.25,0.0,270.25
+SALE_000110,2024-02-21,Customer_016,Printer,Office,East,2,292.28,584.56,0.0,584.56
+SALE_000111,2024-11-19,Customer_065,External HDD,Storage,East,3,225.35,676.05,155.34,520.71
+SALE_000112,2023-02-01,Customer_016,Mouse,Accessories,Central,10,76.0,760.0,0.0,760.0
+SALE_000113,2023-04-05,Customer_061,Power Supply,Components,North,6,437.91,2627.46,0.0,2627.46
+SALE_000114,2024-12-30,Customer_051,Headphones,Audio,Central,1,161.12,161.12,5.26,155.86
+SALE_000115,2023-12-17,Customer_013,Printer,Office,East,3,350.97,1052.91,0.0,1052.91
+SALE_000116,2023-03-30,Customer_017,Graphics Card,Components,East,4,230.47,921.88,0.0,921.88
+SALE_000117,2023-01-24,Customer_056,External HDD,Storage,Central,10,108.6,1086.0,0.0,1086.0
+SALE_000118,2024-02-09,Customer_016,RAM,Components,East,10,161.26,1612.6,0.0,1612.6
+SALE_000119,2024-10-21,Customer_049,Router,Networking,Central,3,210.88,632.64,90.54,542.1
+SALE_000120,2023-09-26,Customer_081,USB Drive,Storage,South,9,53.95,485.55,0.0,485.55
+SALE_000121,2024-05-09,Customer_074,Router,Networking,North,3,123.42,370.26,0.0,370.26
+SALE_000122,2023-05-11,Customer_019,Laptop,Electronics,East,1,1700.41,1700.41,0.0,1700.41
+SALE_000123,2023-11-17,Customer_056,Tablet,Electronics,West,9,702.56,6323.04,1126.36,5196.68
+SALE_000124,2023-06-05,Customer_080,Monitor,Electronics,North,10,1689.09,16890.9,0.0,16890.9
+SALE_000125,2024-01-25,Customer_082,Printer,Office,South,1,436.5,436.5,0.0,436.5
+SALE_000126,2024-05-03,Customer_011,Tablet,Electronics,West,3,773.02,2319.06,0.0,2319.06
+SALE_000127,2024-04-12,Customer_061,Monitor,Electronics,South,6,2174.1,13044.6,2907.01,10137.59
+SALE_000128,2024-11-26,Customer_049,Mouse,Accessories,East,2,62.54,125.08,0.0,125.08
+SALE_000129,2023-05-06,Customer_100,Webcam,Accessories,Central,7,144.8,1013.6,266.72,746.88
+SALE_000130,2023-04-24,Customer_059,USB Drive,Storage,West,10,137.9,1379.0,0.0,1379.0
+SALE_000131,2023-03-27,Customer_092,Graphics Card,Components,West,5,233.98,1169.9,0.0,1169.9
+SALE_000132,2023-05-29,Customer_079,Router,Networking,Central,4,134.33,537.32,12.02,525.3
+SALE_000133,2024-06-07,Customer_043,Graphics Card,Components,South,9,74.76,672.84,0.0,672.84
+SALE_000134,2024-11-26,Customer_020,USB Drive,Storage,North,10,72.41,724.1,0.0,724.1
+SALE_000135,2024-02-24,Customer_058,Router,Networking,Central,10,79.25,792.5,64.39,728.11
+SALE_000136,2023-06-10,Customer_040,Printer,Office,South,5,493.85,2469.25,243.06,2226.19
+SALE_000137,2023-10-21,Customer_090,Case,Components,Central,2,103.94,207.88,0.0,207.88
+SALE_000138,2023-02-27,Customer_061,RAM,Components,South,6,364.93,2189.58,0.0,2189.58
+SALE_000139,2023-08-17,Customer_058,Tablet,Electronics,South,4,389.85,1559.4,210.85,1348.55
+SALE_000140,2024-02-18,Customer_032,Monitor,Electronics,Central,3,698.99,2096.97,0.0,2096.97
+SALE_000141,2024-08-15,Customer_050,Router,Networking,North,2,213.95,427.9,0.0,427.9
+SALE_000142,2024-02-02,Customer_092,Monitor,Electronics,South,1,1341.55,1341.55,0.0,1341.55
+SALE_000143,2024-12-25,Customer_087,Laptop,Electronics,Central,2,1322.95,2645.9,0.0,2645.9
+SALE_000144,2023-10-30,Customer_066,External HDD,Storage,East,7,146.22,1023.54,0.0,1023.54
+SALE_000145,2023-12-30,Customer_024,Case,Components,North,8,306.0,2448.0,0.0,2448.0
+SALE_000146,2024-01-01,Customer_029,Case,Components,North,3,350.18,1050.54,0.0,1050.54
+SALE_000147,2024-08-31,Customer_039,Case,Components,Central,4,179.31,717.24,0.0,717.24
+SALE_000148,2024-06-08,Customer_042,Printer,Office,West,7,376.48,2635.36,0.0,2635.36
+SALE_000149,2023-11-15,Customer_095,USB Drive,Storage,East,9,254.34,2289.06,0.0,2289.06
+SALE_000150,2023-07-12,Customer_030,Mouse,Accessories,West,6,128.1,768.6,0.0,768.6
+SALE_000151,2024-06-28,Customer_055,Power Supply,Components,West,9,190.3,1712.7,450.18,1262.52
+SALE_000152,2024-12-21,Customer_003,Tablet,Electronics,West,4,1016.67,4066.68,0.0,4066.68
+SALE_000153,2023-09-08,Customer_087,SSD,Storage,South,5,83.58,417.9,95.68,322.22
+SALE_000154,2024-11-07,Customer_037,External HDD,Storage,South,1,73.26,73.26,0.0,73.26
+SALE_000155,2024-03-18,Customer_059,Graphics Card,Components,South,7,117.51,822.57,0.0,822.57
+SALE_000156,2023-06-18,Customer_091,Case,Components,North,7,331.29,2319.03,0.0,2319.03
+SALE_000157,2024-08-16,Customer_031,Motherboard,Components,West,10,375.66,3756.6,0.0,3756.6
+SALE_000158,2023-07-10,Customer_034,SSD,Storage,West,8,169.57,1356.56,0.0,1356.56
+SALE_000159,2023-11-06,Customer_013,External HDD,Storage,North,7,178.33,1248.31,0.0,1248.31
+SALE_000160,2024-02-12,Customer_057,RAM,Components,East,7,229.18,1604.26,0.0,1604.26
+SALE_000161,2023-08-31,Customer_031,Tablet,Electronics,Central,1,2234.57,2234.57,0.0,2234.57
+SALE_000162,2024-08-12,Customer_070,Tablet,Electronics,South,3,699.38,2098.14,0.0,2098.14
+SALE_000163,2023-06-19,Customer_072,USB Drive,Storage,North,7,223.6,1565.2,0.0,1565.2
+SALE_000164,2024-09-03,Customer_055,Monitor,Electronics,Central,1,1878.94,1878.94,0.0,1878.94
+SALE_000165,2023-01-07,Customer_024,Webcam,Accessories,East,1,46.99,46.99,0.0,46.99
+SALE_000166,2024-12-18,Customer_004,Laptop,Electronics,South,4,1355.0,5420.0,0.0,5420.0
+SALE_000167,2024-10-13,Customer_087,Monitor,Electronics,Central,3,1453.39,4360.17,0.0,4360.17
+SALE_000168,2024-11-20,Customer_075,Laptop,Electronics,West,9,745.49,6709.41,0.0,6709.41
+SALE_000169,2024-05-21,Customer_071,USB Drive,Storage,East,8,190.22,1521.76,0.0,1521.76
+SALE_000170,2024-05-08,Customer_003,Monitor,Electronics,South,8,1767.35,14138.8,0.0,14138.8
+SALE_000171,2024-02-02,Customer_074,Smartphone,Electronics,West,3,877.98,2633.94,0.0,2633.94
+SALE_000172,2024-08-19,Customer_011,Case,Components,Central,7,158.97,1112.79,0.0,1112.79
+SALE_000173,2024-09-10,Customer_065,Laptop,Electronics,South,8,930.71,7445.68,0.0,7445.68
+SALE_000174,2024-01-02,Customer_090,Keyboard,Accessories,North,10,30.94,309.4,0.0,309.4
+SALE_000175,2024-12-25,Customer_054,USB Drive,Storage,South,3,240.58,721.74,130.26,591.48
+SALE_000176,2024-10-09,Customer_080,Router,Networking,Central,5,39.12,195.6,0.0,195.6
+SALE_000177,2023-04-26,Customer_065,Power Supply,Components,North,8,48.77,390.16,0.0,390.16
+SALE_000178,2024-01-18,Customer_011,Laptop,Electronics,Central,1,690.01,690.01,0.0,690.01
+SALE_000179,2024-06-17,Customer_042,Motherboard,Components,North,3,327.04,981.12,0.0,981.12
+SALE_000180,2023-05-10,Customer_078,Tablet,Electronics,South,4,1640.01,6560.04,0.0,6560.04
+SALE_000181,2023-12-30,Customer_038,Mouse,Accessories,East,6,139.11,834.66,0.0,834.66
+SALE_000182,2023-03-24,Customer_047,Smartphone,Electronics,East,6,1103.63,6621.78,0.0,6621.78
+SALE_000183,2024-02-16,Customer_021,Smartphone,Electronics,Central,1,405.78,405.78,0.0,405.78
+SALE_000184,2023-03-23,Customer_076,Graphics Card,Components,South,10,415.13,4151.3,0.0,4151.3
+SALE_000185,2024-10-18,Customer_011,USB Drive,Storage,Central,5,80.3,401.5,0.0,401.5
+SALE_000186,2023-10-17,Customer_006,Motherboard,Components,North,2,66.91,133.82,0.0,133.82
+SALE_000187,2024-09-27,Customer_026,Laptop,Electronics,Central,3,1482.96,4448.88,736.22,3712.66
+SALE_000188,2023-01-26,Customer_025,Motherboard,Components,Central,6,261.43,1568.58,0.0,1568.58
+SALE_000189,2024-10-31,Customer_045,Printer,Office,South,1,358.72,358.72,0.0,358.72
+SALE_000190,2024-03-02,Customer_064,Graphics Card,Components,South,4,225.72,902.88,0.0,902.88
+SALE_000191,2023-05-17,Customer_020,SSD,Storage,South,4,161.33,645.32,0.0,645.32
+SALE_000192,2024-02-01,Customer_084,SSD,Storage,West,1,163.97,163.97,0.0,163.97
+SALE_000193,2023-05-25,Customer_066,Motherboard,Components,Central,2,193.14,386.28,14.06,372.22
+SALE_000194,2023-12-19,Customer_067,Laptop,Electronics,South,4,1516.4,6065.6,0.0,6065.6
+SALE_000195,2024-05-01,Customer_041,Smartphone,Electronics,South,10,2234.77,22347.7,0.0,22347.7
+SALE_000196,2024-08-20,Customer_001,Tablet,Electronics,Central,8,847.98,6783.84,0.0,6783.84
+SALE_000197,2023-10-14,Customer_001,Graphics Card,Components,North,3,117.83,353.49,84.52,268.97
+SALE_000198,2023-01-31,Customer_092,Mouse,Accessories,West,9,33.94,305.46,0.0,305.46
+SALE_000199,2024-12-06,Customer_098,Laptop,Electronics,Central,4,1736.63,6946.52,0.0,6946.52
+SALE_000200,2024-11-16,Customer_042,Case,Components,South,2,244.76,489.52,125.56,363.96
+SALE_000201,2024-07-29,Customer_037,SSD,Storage,West,9,213.94,1925.46,91.3,1834.16
+SALE_000202,2023-03-04,Customer_099,Tablet,Electronics,West,1,2058.17,2058.17,0.0,2058.17
+SALE_000203,2023-11-27,Customer_061,Case,Components,Central,7,303.0,2121.0,0.0,2121.0
+SALE_000204,2024-12-10,Customer_006,Webcam,Accessories,Central,6,159.85,959.1,0.0,959.1
+SALE_000205,2024-11-20,Customer_026,External HDD,Storage,West,2,135.08,270.16,0.0,270.16
+SALE_000206,2023-06-29,Customer_077,Laptop,Electronics,South,3,1582.36,4747.08,983.21,3763.87
+SALE_000207,2024-10-17,Customer_100,Keyboard,Accessories,North,2,55.42,110.84,0.0,110.84
+SALE_000208,2024-09-29,Customer_025,Headphones,Audio,North,2,42.33,84.66,0.0,84.66
+SALE_000209,2023-08-11,Customer_027,Laptop,Electronics,West,2,1506.95,3013.9,0.0,3013.9
+SALE_000210,2024-05-04,Customer_067,RAM,Components,Central,9,280.15,2521.35,592.0,1929.35
+SALE_000211,2024-03-11,Customer_009,Laptop,Electronics,East,9,1988.22,17893.98,0.0,17893.98
+SALE_000212,2023-03-02,Customer_023,Monitor,Electronics,East,3,855.96,2567.88,599.92,1967.96
+SALE_000213,2023-11-27,Customer_015,RAM,Components,South,2,333.15,666.3,0.0,666.3
+SALE_000214,2023-07-05,Customer_019,Mouse,Accessories,South,10,21.22,212.2,0.0,212.2
+SALE_000215,2024-09-21,Customer_078,Smartphone,Electronics,West,2,1108.08,2216.16,0.0,2216.16
+SALE_000216,2024-01-17,Customer_022,Monitor,Electronics,Central,7,473.35,3313.45,0.0,3313.45
+SALE_000217,2023-03-17,Customer_013,Webcam,Accessories,North,3,136.85,410.55,0.0,410.55
+SALE_000218,2023-01-11,Customer_009,Graphics Card,Components,South,4,157.67,630.68,135.3,495.38
+SALE_000219,2023-01-31,Customer_017,Motherboard,Components,West,3,98.82,296.46,0.0,296.46
+SALE_000220,2023-09-08,Customer_007,Motherboard,Components,East,1,452.07,452.07,72.28,379.79
+SALE_000221,2023-07-08,Customer_002,Motherboard,Components,East,3,270.16,810.48,0.0,810.48
+SALE_000222,2024-03-20,Customer_034,RAM,Components,North,4,301.33,1205.32,0.0,1205.32
+SALE_000223,2023-07-30,Customer_004,Case,Components,North,10,203.5,2035.0,284.05,1750.95
+SALE_000224,2024-03-31,Customer_081,Mouse,Accessories,East,8,117.71,941.68,0.0,941.68
+SALE_000225,2024-04-23,Customer_022,USB Drive,Storage,Central,4,43.54,174.16,0.0,174.16
+SALE_000226,2024-07-21,Customer_040,Case,Components,West,5,151.13,755.65,0.0,755.65
+SALE_000227,2024-04-10,Customer_035,RAM,Components,East,1,375.78,375.78,0.0,375.78
+SALE_000228,2024-05-06,Customer_090,Power Supply,Components,North,10,258.17,2581.7,0.0,2581.7
+SALE_000229,2023-12-22,Customer_048,RAM,Components,South,2,189.1,378.2,0.0,378.2
+SALE_000230,2023-05-10,Customer_082,Router,Networking,East,5,77.97,389.85,0.0,389.85
+SALE_000231,2023-05-22,Customer_029,USB Drive,Storage,West,5,268.34,1341.7,0.0,1341.7
+SALE_000232,2024-09-11,Customer_018,Router,Networking,West,8,181.44,1451.52,404.05,1047.47
+SALE_000233,2024-02-21,Customer_037,Keyboard,Accessories,West,10,39.46,394.6,0.0,394.6
+SALE_000234,2024-04-07,Customer_048,Router,Networking,East,8,90.62,724.96,0.0,724.96
+SALE_000235,2024-02-09,Customer_077,Power Supply,Components,South,4,333.41,1333.64,0.0,1333.64
+SALE_000236,2023-10-27,Customer_010,Smartphone,Electronics,South,4,1012.36,4049.44,0.0,4049.44
+SALE_000237,2023-06-02,Customer_017,Laptop,Electronics,North,3,1238.25,3714.75,0.0,3714.75
+SALE_000238,2023-12-04,Customer_073,Monitor,Electronics,Central,10,1073.65,10736.5,0.0,10736.5
+SALE_000239,2024-12-05,Customer_062,Webcam,Accessories,North,6,127.72,766.32,32.78,733.54
+SALE_000240,2024-08-17,Customer_009,Monitor,Electronics,West,7,1017.83,7124.81,0.0,7124.81
+SALE_000241,2023-05-20,Customer_072,Power Supply,Components,Central,1,364.77,364.77,32.4,332.37
+SALE_000242,2023-08-23,Customer_017,Power Supply,Components,East,6,58.73,352.38,0.0,352.38
+SALE_000243,2024-08-04,Customer_094,Keyboard,Accessories,East,2,69.0,138.0,35.3,102.7
+SALE_000244,2023-05-27,Customer_049,Motherboard,Components,East,5,386.57,1932.85,132.68,1800.17
+SALE_000245,2023-12-07,Customer_020,USB Drive,Storage,North,10,88.81,888.1,73.97,814.13
+SALE_000246,2024-05-28,Customer_087,Case,Components,North,6,206.27,1237.62,0.0,1237.62
+SALE_000247,2024-10-20,Customer_014,External HDD,Storage,South,4,213.99,855.96,0.0,855.96
+SALE_000248,2024-01-03,Customer_077,Case,Components,North,7,79.81,558.67,0.0,558.67
+SALE_000249,2023-02-19,Customer_037,Keyboard,Accessories,East,6,118.15,708.9,0.0,708.9
+SALE_000250,2024-11-10,Customer_043,SSD,Storage,East,10,93.53,935.3,0.0,935.3
+SALE_000251,2023-04-18,Customer_051,RAM,Components,South,10,251.5,2515.0,0.0,2515.0
+SALE_000252,2024-11-04,Customer_076,Tablet,Electronics,North,8,355.2,2841.6,0.0,2841.6
+SALE_000253,2023-04-14,Customer_031,Headphones,Audio,North,4,270.55,1082.2,311.74,770.46
+SALE_000254,2024-07-04,Customer_045,Case,Components,East,6,215.86,1295.16,0.0,1295.16
+SALE_000255,2023-07-29,Customer_095,External HDD,Storage,East,3,151.87,455.61,0.0,455.61
+SALE_000256,2024-08-09,Customer_100,Webcam,Accessories,Central,7,132.49,927.43,0.0,927.43
+SALE_000257,2023-02-09,Customer_051,Case,Components,North,5,297.38,1486.9,0.0,1486.9
+SALE_000258,2023-02-27,Customer_094,Motherboard,Components,Central,3,143.8,431.4,0.0,431.4
+SALE_000259,2024-12-24,Customer_083,Headphones,Audio,North,5,95.32,476.6,113.93,362.67
+SALE_000260,2024-05-29,Customer_043,External HDD,Storage,South,1,169.85,169.85,0.0,169.85
+SALE_000261,2024-08-27,Customer_092,Smartphone,Electronics,Central,3,1695.69,5087.07,0.0,5087.07
+SALE_000262,2023-08-04,Customer_023,Printer,Office,Central,6,342.59,2055.54,538.33,1517.21
+SALE_000263,2023-05-23,Customer_024,Mouse,Accessories,West,5,125.69,628.45,0.0,628.45
+SALE_000264,2023-09-15,Customer_031,External HDD,Storage,North,2,70.75,141.5,0.0,141.5
+SALE_000265,2023-04-11,Customer_041,Headphones,Audio,East,7,151.81,1062.67,0.0,1062.67
+SALE_000266,2024-10-05,Customer_056,Power Supply,Components,South,3,267.8,803.4,0.0,803.4
+SALE_000267,2023-06-23,Customer_081,Mouse,Accessories,South,10,136.56,1365.6,329.9,1035.7
+SALE_000268,2023-06-16,Customer_065,Case,Components,South,1,304.49,304.49,0.0,304.49
+SALE_000269,2024-12-02,Customer_052,Case,Components,Central,1,264.29,264.29,4.93,259.36
+SALE_000270,2023-09-25,Customer_069,Monitor,Electronics,East,3,1577.02,4731.06,15.38,4715.68
+SALE_000271,2024-09-24,Customer_097,Webcam,Accessories,South,7,34.77,243.39,0.0,243.39
+SALE_000272,2024-11-26,Customer_065,Graphics Card,Components,North,4,130.47,521.88,0.0,521.88
+SALE_000273,2023-05-17,Customer_006,USB Drive,Storage,South,1,230.98,230.98,0.0,230.98
+SALE_000274,2023-07-30,Customer_077,Headphones,Audio,West,3,167.71,503.13,0.0,503.13
+SALE_000275,2023-10-13,Customer_071,USB Drive,Storage,Central,1,242.68,242.68,0.0,242.68
+SALE_000276,2024-03-19,Customer_066,External HDD,Storage,North,8,71.54,572.32,62.83,509.49
+SALE_000277,2023-10-19,Customer_071,Motherboard,Components,South,9,225.98,2033.82,0.0,2033.82
+SALE_000278,2023-03-03,Customer_078,Monitor,Electronics,Central,10,1219.24,12192.4,0.0,12192.4
+SALE_000279,2023-08-31,Customer_046,Webcam,Accessories,West,10,140.85,1408.5,0.0,1408.5
+SALE_000280,2023-10-29,Customer_039,Monitor,Electronics,West,2,911.8,1823.6,0.0,1823.6
+SALE_000281,2023-02-11,Customer_029,RAM,Components,West,5,164.94,824.7,0.0,824.7
+SALE_000282,2024-10-20,Customer_052,Keyboard,Accessories,South,1,19.63,19.63,3.57,16.06
+SALE_000283,2023-06-18,Customer_009,Mouse,Accessories,North,5,112.71,563.55,0.0,563.55
+SALE_000284,2024-11-08,Customer_025,Webcam,Accessories,East,9,29.8,268.2,21.05,247.15
+SALE_000285,2023-12-26,Customer_060,Keyboard,Accessories,South,5,123.24,616.2,0.0,616.2
+SALE_000286,2024-04-06,Customer_034,Mouse,Accessories,East,5,40.43,202.15,0.0,202.15
+SALE_000287,2024-04-24,Customer_025,SSD,Storage,South,6,162.41,974.46,0.0,974.46
+SALE_000288,2024-05-07,Customer_011,Motherboard,Components,West,8,250.06,2000.48,0.0,2000.48
+SALE_000289,2023-03-30,Customer_084,Headphones,Audio,East,3,126.21,378.63,0.0,378.63
+SALE_000290,2024-05-21,Customer_086,Printer,Office,Central,7,185.32,1297.24,0.0,1297.24
+SALE_000291,2023-11-25,Customer_070,Monitor,Electronics,East,10,1040.76,10407.6,2621.98,7785.62
+SALE_000292,2024-02-11,Customer_016,Keyboard,Accessories,South,4,29.83,119.32,8.16,111.16
+SALE_000293,2023-08-12,Customer_026,Tablet,Electronics,East,7,875.97,6131.79,0.0,6131.79
+SALE_000294,2023-06-18,Customer_086,Webcam,Accessories,North,9,22.12,199.08,0.0,199.08
+SALE_000295,2023-01-29,Customer_071,Mouse,Accessories,West,8,40.6,324.8,0.0,324.8
+SALE_000296,2023-05-21,Customer_067,Tablet,Electronics,West,4,1443.99,5775.96,0.0,5775.96
+SALE_000297,2023-03-26,Customer_057,Monitor,Electronics,East,2,275.15,550.3,0.0,550.3
+SALE_000298,2024-04-17,Customer_062,Power Supply,Components,East,7,145.2,1016.4,0.0,1016.4
+SALE_000299,2023-07-14,Customer_085,Printer,Office,East,8,505.01,4040.08,0.0,4040.08
+SALE_000300,2023-07-09,Customer_034,USB Drive,Storage,East,5,194.72,973.6,0.0,973.6
+SALE_000301,2023-10-11,Customer_033,Mouse,Accessories,North,9,153.75,1383.75,0.0,1383.75
+SALE_000302,2023-11-30,Customer_100,Mouse,Accessories,Central,9,24.44,219.96,0.0,219.96
+SALE_000303,2023-10-06,Customer_057,Graphics Card,Components,Central,10,159.8,1598.0,0.0,1598.0
+SALE_000304,2024-07-21,Customer_005,Router,Networking,West,1,100.59,100.59,0.0,100.59
+SALE_000305,2023-02-16,Customer_056,SSD,Storage,South,9,91.59,824.31,11.53,812.78
+SALE_000306,2024-09-22,Customer_052,Headphones,Audio,West,2,207.14,414.28,0.0,414.28
+SALE_000307,2024-11-05,Customer_014,Printer,Office,North,5,168.18,840.9,0.0,840.9
+SALE_000308,2024-06-12,Customer_027,Webcam,Accessories,East,10,130.37,1303.7,59.37,1244.33
+SALE_000309,2023-07-08,Customer_003,Mouse,Accessories,West,10,43.0,430.0,0.0,430.0
+SALE_000310,2023-02-28,Customer_070,Smartphone,Electronics,South,10,1835.23,18352.3,0.0,18352.3
+SALE_000311,2023-06-27,Customer_068,Graphics Card,Components,North,4,145.08,580.32,0.0,580.32
+SALE_000312,2024-12-18,Customer_078,Mouse,Accessories,West,5,65.56,327.8,0.0,327.8
+SALE_000313,2024-05-14,Customer_044,Headphones,Audio,West,7,58.87,412.09,0.0,412.09
+SALE_000314,2023-03-26,Customer_043,Case,Components,West,5,318.37,1591.85,0.0,1591.85
+SALE_000315,2024-01-27,Customer_078,Power Supply,Components,South,2,152.61,305.22,0.0,305.22
+SALE_000316,2024-05-23,Customer_091,Case,Components,North,8,111.26,890.08,0.0,890.08
+SALE_000317,2024-02-03,Customer_083,Router,Networking,West,6,157.02,942.12,0.0,942.12
+SALE_000318,2024-03-16,Customer_065,External HDD,Storage,West,2,99.28,198.56,17.91,180.65
+SALE_000319,2024-08-01,Customer_074,External HDD,Storage,Central,8,53.6,428.8,63.36,365.44
+SALE_000320,2024-02-29,Customer_081,USB Drive,Storage,North,4,148.0,592.0,0.0,592.0
+SALE_000321,2024-01-24,Customer_021,Case,Components,East,3,118.8,356.4,0.0,356.4
+SALE_000322,2023-09-23,Customer_081,Smartphone,Electronics,Central,9,1439.52,12955.68,0.0,12955.68
+SALE_000323,2023-02-26,Customer_069,Printer,Office,North,7,431.84,3022.88,381.7,2641.18
+SALE_000324,2024-05-11,Customer_009,Power Supply,Components,North,8,65.72,525.76,44.66,481.1
+SALE_000325,2023-08-03,Customer_020,Keyboard,Accessories,East,8,39.34,314.72,0.0,314.72
+SALE_000326,2024-02-06,Customer_027,Monitor,Electronics,East,3,549.98,1649.94,0.0,1649.94
+SALE_000327,2024-08-13,Customer_081,Tablet,Electronics,South,5,1718.45,8592.25,0.0,8592.25
+SALE_000328,2024-12-26,Customer_016,Printer,Office,North,7,253.04,1771.28,0.0,1771.28
+SALE_000329,2024-05-31,Customer_039,Case,Components,East,1,331.54,331.54,80.21,251.33
+SALE_000330,2023-03-23,Customer_045,Webcam,Accessories,Central,2,118.87,237.74,0.0,237.74
+SALE_000331,2024-06-24,Customer_023,Mouse,Accessories,Central,3,113.02,339.06,0.0,339.06
+SALE_000332,2024-12-14,Customer_065,RAM,Components,Central,8,59.58,476.64,0.0,476.64
+SALE_000333,2023-09-01,Customer_094,Headphones,Audio,South,6,205.49,1232.94,0.0,1232.94
+SALE_000334,2023-08-09,Customer_003,Router,Networking,Central,6,183.9,1103.4,0.0,1103.4
+SALE_000335,2024-09-21,Customer_006,Printer,Office,Central,1,225.39,225.39,0.0,225.39
+SALE_000336,2024-09-28,Customer_067,Graphics Card,Components,South,8,123.28,986.24,261.21,725.03
+SALE_000337,2023-09-13,Customer_051,USB Drive,Storage,South,4,110.78,443.12,0.0,443.12
+SALE_000338,2024-08-19,Customer_080,RAM,Components,South,2,179.98,359.96,0.0,359.96
+SALE_000339,2024-04-07,Customer_091,Case,Components,South,10,127.36,1273.6,0.0,1273.6
+SALE_000340,2024-05-10,Customer_085,Graphics Card,Components,West,10,213.08,2130.8,0.0,2130.8
+SALE_000341,2024-05-10,Customer_078,RAM,Components,South,2,214.98,429.96,0.0,429.96
+SALE_000342,2023-05-29,Customer_008,Power Supply,Components,East,6,133.89,803.34,0.0,803.34
+SALE_000343,2023-08-07,Customer_018,Power Supply,Components,East,6,202.98,1217.88,0.0,1217.88
+SALE_000344,2024-02-07,Customer_048,Tablet,Electronics,South,2,2007.81,4015.62,0.0,4015.62
+SALE_000345,2024-09-12,Customer_097,Router,Networking,Central,3,119.83,359.49,0.0,359.49
+SALE_000346,2023-06-12,Customer_097,Webcam,Accessories,West,8,100.61,804.88,0.0,804.88
+SALE_000347,2024-03-01,Customer_034,Webcam,Accessories,Central,8,79.18,633.44,0.0,633.44
+SALE_000348,2023-11-18,Customer_061,Monitor,Electronics,North,9,1845.65,16610.85,0.0,16610.85
+SALE_000349,2023-11-23,Customer_094,External HDD,Storage,South,3,57.7,173.1,0.0,173.1
+SALE_000350,2024-03-17,Customer_046,Keyboard,Accessories,Central,7,62.03,434.21,0.0,434.21
+SALE_000351,2023-02-27,Customer_012,Router,Networking,East,4,66.48,265.92,74.46,191.46
+SALE_000352,2023-06-05,Customer_097,External HDD,Storage,North,6,158.78,952.68,0.0,952.68
+SALE_000353,2024-11-26,Customer_046,Router,Networking,West,7,58.69,410.83,0.0,410.83
+SALE_000354,2023-05-12,Customer_037,Headphones,Audio,North,7,114.15,799.05,0.0,799.05
+SALE_000355,2023-06-03,Customer_039,Monitor,Electronics,South,7,1629.51,11406.57,0.0,11406.57
+SALE_000356,2024-11-07,Customer_046,Graphics Card,Components,North,1,45.04,45.04,0.0,45.04
+SALE_000357,2023-10-04,Customer_056,Headphones,Audio,West,5,43.39,216.95,0.0,216.95
+SALE_000358,2023-06-06,Customer_036,Monitor,Electronics,North,3,1286.11,3858.33,0.0,3858.33
+SALE_000359,2023-10-11,Customer_069,SSD,Storage,South,5,41.06,205.3,0.0,205.3
+SALE_000360,2023-02-19,Customer_060,Motherboard,Components,East,8,134.28,1074.24,0.0,1074.24
+SALE_000361,2024-07-30,Customer_056,Motherboard,Components,East,4,112.11,448.44,0.0,448.44
+SALE_000362,2023-03-31,Customer_059,Smartphone,Electronics,East,1,1743.53,1743.53,323.98,1419.55
+SALE_000363,2024-07-04,Customer_042,Tablet,Electronics,East,4,1560.61,6242.44,0.0,6242.44
+SALE_000364,2023-07-27,Customer_084,Printer,Office,South,4,455.72,1822.88,0.0,1822.88
+SALE_000365,2024-05-17,Customer_014,Case,Components,South,9,338.25,3044.25,0.0,3044.25
+SALE_000366,2023-02-18,Customer_059,Tablet,Electronics,Central,5,761.1,3805.5,0.0,3805.5
+SALE_000367,2024-05-24,Customer_004,Motherboard,Components,East,5,79.0,395.0,0.0,395.0
+SALE_000368,2024-10-31,Customer_051,Router,Networking,West,5,147.79,738.95,203.44,535.51
+SALE_000369,2023-06-11,Customer_050,Laptop,Electronics,North,4,441.22,1764.88,0.0,1764.88
+SALE_000370,2023-03-03,Customer_004,Graphics Card,Components,East,5,59.5,297.5,0.0,297.5
+SALE_000371,2023-11-27,Customer_004,Router,Networking,East,6,98.52,591.12,0.0,591.12
+SALE_000372,2023-02-11,Customer_029,Tablet,Electronics,West,6,1024.1,6144.6,0.0,6144.6
+SALE_000373,2023-08-21,Customer_077,Router,Networking,West,8,225.29,1802.32,0.0,1802.32
+SALE_000374,2024-06-23,Customer_045,Printer,Office,East,4,415.57,1662.28,0.0,1662.28
+SALE_000375,2023-11-23,Customer_016,Keyboard,Accessories,South,2,131.32,262.64,0.0,262.64
+SALE_000376,2024-02-19,Customer_073,Motherboard,Components,North,2,122.54,245.08,0.0,245.08
+SALE_000377,2023-02-11,Customer_093,Tablet,Electronics,South,10,457.68,4576.8,0.0,4576.8
+SALE_000378,2023-08-16,Customer_042,Smartphone,Electronics,North,2,1371.94,2743.88,0.0,2743.88
+SALE_000379,2024-08-04,Customer_014,Webcam,Accessories,North,5,24.78,123.9,0.0,123.9
+SALE_000380,2024-11-25,Customer_080,Case,Components,South,7,90.48,633.36,0.0,633.36
+SALE_000381,2024-10-07,Customer_095,Mouse,Accessories,South,9,38.13,343.17,13.24,329.93
+SALE_000382,2023-06-02,Customer_005,Graphics Card,Components,North,5,444.75,2223.75,179.48,2044.27
+SALE_000383,2023-02-01,Customer_045,External HDD,Storage,South,5,70.17,350.85,0.0,350.85
+SALE_000384,2023-10-15,Customer_067,Smartphone,Electronics,West,4,664.17,2656.68,0.0,2656.68
+SALE_000385,2023-02-28,Customer_078,USB Drive,Storage,West,1,60.39,60.39,0.0,60.39
+SALE_000386,2023-04-25,Customer_068,Case,Components,South,7,353.18,2472.26,0.0,2472.26
+SALE_000387,2023-01-09,Customer_100,RAM,Components,South,2,286.26,572.52,0.0,572.52
+SALE_000388,2024-12-08,Customer_004,Case,Components,West,6,63.57,381.42,54.36,327.06
+SALE_000389,2024-11-14,Customer_091,Motherboard,Components,West,1,278.55,278.55,9.14,269.41
+SALE_000390,2024-04-08,Customer_025,Monitor,Electronics,West,4,635.71,2542.84,0.0,2542.84
+SALE_000391,2024-06-25,Customer_078,Laptop,Electronics,Central,1,1201.28,1201.28,0.0,1201.28
+SALE_000392,2023-08-21,Customer_046,Router,Networking,Central,8,72.72,581.76,0.0,581.76
+SALE_000393,2023-01-01,Customer_073,Headphones,Audio,South,4,204.49,817.96,92.86,725.1
+SALE_000394,2023-12-04,Customer_083,SSD,Storage,North,5,61.97,309.85,0.0,309.85
+SALE_000395,2023-03-30,Customer_064,Laptop,Electronics,North,2,1768.75,3537.5,0.0,3537.5
+SALE_000396,2024-12-21,Customer_019,RAM,Components,North,4,235.41,941.64,0.0,941.64
+SALE_000397,2023-06-06,Customer_074,Headphones,Audio,East,6,220.14,1320.84,0.0,1320.84
+SALE_000398,2024-11-04,Customer_044,Laptop,Electronics,South,9,1216.84,10951.56,0.0,10951.56
+SALE_000399,2023-11-26,Customer_085,External HDD,Storage,West,5,206.08,1030.4,180.26,850.14
+SALE_000400,2023-06-03,Customer_048,Graphics Card,Components,Central,10,284.73,2847.3,0.0,2847.3
+SALE_000401,2023-04-14,Customer_010,Smartphone,Electronics,Central,8,2153.31,17226.48,5054.25,12172.23
+SALE_000402,2023-02-14,Customer_064,Monitor,Electronics,West,8,1370.12,10960.96,0.0,10960.96
+SALE_000403,2023-07-20,Customer_094,Keyboard,Accessories,North,7,62.16,435.12,0.0,435.12
+SALE_000404,2024-04-06,Customer_031,SSD,Storage,East,2,178.26,356.52,0.0,356.52
+SALE_000405,2023-08-07,Customer_033,Power Supply,Components,East,8,114.1,912.8,0.0,912.8
+SALE_000406,2024-10-08,Customer_082,Headphones,Audio,Central,9,47.91,431.19,83.15,348.04
+SALE_000407,2024-05-02,Customer_080,Tablet,Electronics,North,2,290.42,580.84,0.0,580.84
+SALE_000408,2024-10-23,Customer_079,Printer,Office,South,8,174.68,1397.44,331.74,1065.7
+SALE_000409,2023-11-18,Customer_041,Keyboard,Accessories,North,8,55.06,440.48,0.0,440.48
+SALE_000410,2023-03-16,Customer_028,Power Supply,Components,Central,3,218.78,656.34,0.0,656.34
+SALE_000411,2024-01-06,Customer_003,Laptop,Electronics,West,9,327.24,2945.16,0.0,2945.16
+SALE_000412,2023-04-22,Customer_035,Graphics Card,Components,South,6,257.25,1543.5,0.0,1543.5
+SALE_000413,2024-07-18,Customer_096,Tablet,Electronics,Central,1,1050.59,1050.59,0.0,1050.59
+SALE_000414,2023-11-04,Customer_007,Graphics Card,Components,South,2,255.33,510.66,0.0,510.66
+SALE_000415,2023-08-20,Customer_058,Webcam,Accessories,West,6,24.51,147.06,0.0,147.06
+SALE_000416,2023-04-05,Customer_040,RAM,Components,North,7,270.66,1894.62,0.0,1894.62
+SALE_000417,2024-03-30,Customer_084,Keyboard,Accessories,East,3,120.87,362.61,49.54,313.07
+SALE_000418,2023-10-24,Customer_017,Monitor,Electronics,South,10,1003.65,10036.5,0.0,10036.5
+SALE_000419,2023-11-14,Customer_076,RAM,Components,West,8,404.13,3233.04,0.0,3233.04
+SALE_000420,2023-07-03,Customer_062,Webcam,Accessories,East,5,40.15,200.75,0.0,200.75
+SALE_000421,2024-04-10,Customer_082,Keyboard,Accessories,East,7,113.54,794.78,0.0,794.78
+SALE_000422,2023-11-10,Customer_095,Webcam,Accessories,East,1,50.44,50.44,10.83,39.61
+SALE_000423,2024-12-29,Customer_023,Printer,Office,North,7,232.36,1626.52,0.0,1626.52
+SALE_000424,2023-06-07,Customer_067,Keyboard,Accessories,West,2,83.5,167.0,0.0,167.0
+SALE_000425,2024-11-07,Customer_041,Headphones,Audio,East,3,151.69,455.07,0.0,455.07
+SALE_000426,2023-12-29,Customer_097,SSD,Storage,East,6,89.45,536.7,0.0,536.7
+SALE_000427,2023-08-20,Customer_091,Tablet,Electronics,Central,7,1585.58,11099.06,0.0,11099.06
+SALE_000428,2024-10-12,Customer_069,USB Drive,Storage,North,6,213.41,1280.46,0.0,1280.46
+SALE_000429,2024-03-21,Customer_031,Power Supply,Components,West,8,248.03,1984.24,0.0,1984.24
+SALE_000430,2023-02-03,Customer_078,Printer,Office,Central,9,202.46,1822.14,246.96,1575.18
+SALE_000431,2023-03-31,Customer_002,Mouse,Accessories,North,2,65.9,131.8,0.0,131.8
+SALE_000432,2024-03-30,Customer_038,Monitor,Electronics,Central,9,531.98,4787.82,0.0,4787.82
+SALE_000433,2023-12-29,Customer_015,Tablet,Electronics,East,10,1186.53,11865.3,0.0,11865.3
+SALE_000434,2023-11-23,Customer_025,Router,Networking,Central,4,141.54,566.16,0.0,566.16
+SALE_000435,2023-02-09,Customer_099,SSD,Storage,West,8,196.83,1574.64,0.0,1574.64
+SALE_000436,2023-10-20,Customer_037,Motherboard,Components,West,8,118.39,947.12,0.0,947.12
+SALE_000437,2023-01-07,Customer_012,Webcam,Accessories,South,6,32.18,193.08,0.0,193.08
+SALE_000438,2023-11-21,Customer_036,Case,Components,West,3,104.67,314.01,0.0,314.01
+SALE_000439,2024-06-15,Customer_095,SSD,Storage,Central,9,62.47,562.23,0.0,562.23
+SALE_000440,2023-01-02,Customer_043,Laptop,Electronics,East,5,871.53,4357.65,0.0,4357.65
+SALE_000441,2023-09-06,Customer_068,Monitor,Electronics,West,7,2104.28,14729.96,0.0,14729.96
+SALE_000442,2023-11-22,Customer_060,Printer,Office,West,6,190.24,1141.44,0.0,1141.44
+SALE_000443,2023-06-22,Customer_065,Motherboard,Components,Central,6,259.67,1558.02,0.0,1558.02
+SALE_000444,2023-05-03,Customer_063,Graphics Card,Components,West,1,77.28,77.28,0.0,77.28
+SALE_000445,2023-04-24,Customer_074,Monitor,Electronics,Central,6,1571.68,9430.08,1559.72,7870.36
+SALE_000446,2023-07-04,Customer_079,Smartphone,Electronics,West,3,2228.41,6685.23,0.0,6685.23
+SALE_000447,2023-06-01,Customer_076,Router,Networking,North,1,165.3,165.3,0.0,165.3
+SALE_000448,2024-12-07,Customer_095,Smartphone,Electronics,South,6,397.18,2383.08,0.0,2383.08
+SALE_000449,2023-02-08,Customer_099,Mouse,Accessories,East,5,83.53,417.65,0.0,417.65
+SALE_000450,2023-04-22,Customer_074,Graphics Card,Components,Central,1,349.8,349.8,0.0,349.8
+SALE_000451,2024-11-14,Customer_013,Headphones,Audio,West,1,224.98,224.98,50.37,174.61
+SALE_000452,2024-07-05,Customer_057,External HDD,Storage,West,2,233.28,466.56,0.0,466.56
+SALE_000453,2023-01-23,Customer_004,Keyboard,Accessories,South,4,22.92,91.68,17.91,73.77
+SALE_000454,2024-12-09,Customer_057,Printer,Office,North,1,358.92,358.92,0.0,358.92
+SALE_000455,2024-06-20,Customer_006,Webcam,Accessories,South,6,105.0,630.0,182.06,447.94
+SALE_000456,2024-10-12,Customer_004,Monitor,Electronics,West,10,1720.27,17202.7,56.85,17145.85
+SALE_000457,2024-05-24,Customer_072,Keyboard,Accessories,Central,1,47.91,47.91,5.27,42.64
+SALE_000458,2024-06-07,Customer_054,Webcam,Accessories,North,5,39.16,195.8,0.0,195.8
+SALE_000459,2023-01-28,Customer_100,External HDD,Storage,East,2,126.13,252.26,0.0,252.26
+SALE_000460,2023-11-13,Customer_075,RAM,Components,West,3,413.88,1241.64,0.0,1241.64
+SALE_000461,2024-03-31,Customer_006,Mouse,Accessories,West,6,50.8,304.8,0.0,304.8
+SALE_000462,2024-01-19,Customer_005,Mouse,Accessories,Central,10,87.42,874.2,0.0,874.2
+SALE_000463,2023-04-26,Customer_056,Power Supply,Components,West,2,59.82,119.64,1.6,118.04
+SALE_000464,2023-02-28,Customer_037,Case,Components,North,2,313.59,627.18,0.0,627.18
+SALE_000465,2023-12-25,Customer_032,Keyboard,Accessories,Central,4,69.69,278.76,0.0,278.76
+SALE_000466,2024-10-15,Customer_043,Motherboard,Components,North,3,61.14,183.42,0.0,183.42
+SALE_000467,2023-08-12,Customer_002,Mouse,Accessories,West,8,94.33,754.64,19.11,735.53
+SALE_000468,2024-10-24,Customer_006,Headphones,Audio,South,4,110.04,440.16,0.0,440.16
+SALE_000469,2023-02-10,Customer_080,Monitor,Electronics,North,2,1811.98,3623.96,777.65,2846.31
+SALE_000470,2024-01-28,Customer_069,Smartphone,Electronics,West,4,1540.95,6163.8,450.57,5713.23
+SALE_000471,2024-10-03,Customer_060,RAM,Components,East,4,126.61,506.44,0.0,506.44
+SALE_000472,2023-12-07,Customer_056,Keyboard,Accessories,Central,3,93.0,279.0,0.0,279.0
+SALE_000473,2024-11-01,Customer_074,Motherboard,Components,West,5,144.93,724.65,0.0,724.65
+SALE_000474,2023-10-18,Customer_048,Keyboard,Accessories,East,8,90.31,722.48,36.47,686.01
+SALE_000475,2023-04-29,Customer_038,Tablet,Electronics,East,3,338.75,1016.25,92.45,923.8
+SALE_000476,2023-10-04,Customer_005,RAM,Components,South,6,208.39,1250.34,0.0,1250.34
+SALE_000477,2023-03-18,Customer_031,Tablet,Electronics,East,5,1678.82,8394.1,0.0,8394.1
+SALE_000478,2024-02-14,Customer_037,Motherboard,Components,East,1,169.59,169.59,0.0,169.59
+SALE_000479,2023-10-05,Customer_009,Headphones,Audio,East,7,127.78,894.46,0.0,894.46
+SALE_000480,2024-09-15,Customer_048,Smartphone,Electronics,West,5,1547.56,7737.8,0.0,7737.8
+SALE_000481,2023-02-04,Customer_080,Monitor,Electronics,South,1,837.86,837.86,0.0,837.86
+SALE_000482,2024-02-04,Customer_067,Graphics Card,Components,Central,2,237.68,475.36,0.0,475.36
+SALE_000483,2023-05-19,Customer_069,Laptop,Electronics,East,6,1315.94,7895.64,674.1,7221.54
+SALE_000484,2024-12-27,Customer_052,Graphics Card,Components,North,6,97.89,587.34,151.28,436.06
+SALE_000485,2024-10-24,Customer_007,Graphics Card,Components,East,2,123.8,247.6,0.0,247.6
+SALE_000486,2023-12-25,Customer_016,RAM,Components,Central,8,207.15,1657.2,0.0,1657.2
+SALE_000487,2024-12-24,Customer_070,Mouse,Accessories,South,9,88.38,795.42,0.0,795.42
+SALE_000488,2023-04-20,Customer_020,Keyboard,Accessories,South,7,138.74,971.18,0.0,971.18
+SALE_000489,2023-06-26,Customer_060,Monitor,Electronics,West,4,515.75,2063.0,0.0,2063.0
+SALE_000490,2024-02-21,Customer_079,Power Supply,Components,South,8,216.25,1730.0,0.0,1730.0
+SALE_000491,2024-08-10,Customer_047,SSD,Storage,North,6,167.85,1007.1,0.0,1007.1
+SALE_000492,2024-11-06,Customer_069,Headphones,Audio,Central,1,168.85,168.85,46.58,122.27
+SALE_000493,2024-12-23,Customer_095,SSD,Storage,Central,7,237.9,1665.3,0.0,1665.3
+SALE_000494,2024-06-16,Customer_015,Keyboard,Accessories,Central,9,67.07,603.63,0.0,603.63
+SALE_000495,2024-04-04,Customer_071,Motherboard,Components,North,1,65.07,65.07,3.6,61.47
+SALE_000496,2024-11-07,Customer_088,Mouse,Accessories,South,8,84.91,679.28,72.1,607.18
+SALE_000497,2023-04-02,Customer_002,Graphics Card,Components,East,1,211.13,211.13,4.21,206.92
+SALE_000498,2024-01-27,Customer_076,Mouse,Accessories,West,6,73.47,440.82,50.69,390.13
+SALE_000499,2024-08-28,Customer_097,Laptop,Electronics,West,1,1271.25,1271.25,0.0,1271.25
+SALE_000500,2024-07-27,Customer_023,External HDD,Storage,West,2,227.58,455.16,0.0,455.16
+SALE_000501,2023-11-15,Customer_098,Power Supply,Components,North,6,209.32,1255.92,0.0,1255.92
+SALE_000502,2023-05-24,Customer_001,Smartphone,Electronics,Central,10,1716.69,17166.9,0.0,17166.9
+SALE_000503,2023-09-04,Customer_028,USB Drive,Storage,North,10,154.62,1546.2,0.0,1546.2
+SALE_000504,2023-01-17,Customer_033,Smartphone,Electronics,North,4,339.69,1358.76,290.6,1068.16
+SALE_000505,2024-03-11,Customer_099,RAM,Components,North,5,89.1,445.5,0.0,445.5
+SALE_000506,2024-04-20,Customer_020,Router,Networking,West,4,150.04,600.16,0.0,600.16
+SALE_000507,2024-10-23,Customer_027,USB Drive,Storage,Central,2,211.37,422.74,0.0,422.74
+SALE_000508,2024-11-18,Customer_098,Smartphone,Electronics,Central,9,273.98,2465.82,0.0,2465.82
+SALE_000509,2023-02-07,Customer_050,Graphics Card,Components,East,1,246.66,246.66,0.0,246.66
+SALE_000510,2023-06-18,Customer_031,External HDD,Storage,South,4,271.32,1085.28,0.0,1085.28
+SALE_000511,2024-11-07,Customer_056,Tablet,Electronics,West,1,594.56,594.56,0.0,594.56
+SALE_000512,2024-04-28,Customer_066,Smartphone,Electronics,West,8,348.99,2791.92,0.0,2791.92
+SALE_000513,2023-04-03,Customer_025,Printer,Office,Central,3,124.94,374.82,0.0,374.82
+SALE_000514,2023-04-21,Customer_098,Keyboard,Accessories,Central,8,89.63,717.04,164.01,553.03
+SALE_000515,2024-08-21,Customer_098,Webcam,Accessories,North,9,61.05,549.45,0.0,549.45
+SALE_000516,2024-06-29,Customer_041,Router,Networking,Central,1,113.17,113.17,0.0,113.17
+SALE_000517,2024-03-16,Customer_042,Smartphone,Electronics,Central,1,1437.19,1437.19,142.21,1294.98
+SALE_000518,2023-03-06,Customer_060,Tablet,Electronics,West,9,396.77,3570.93,0.0,3570.93
+SALE_000519,2024-05-22,Customer_097,Mouse,Accessories,East,10,97.87,978.7,0.0,978.7
+SALE_000520,2023-12-11,Customer_033,Smartphone,Electronics,North,5,936.83,4684.15,0.0,4684.15
+SALE_000521,2024-05-23,Customer_056,SSD,Storage,North,3,195.76,587.28,0.0,587.28
+SALE_000522,2023-05-31,Customer_016,Mouse,Accessories,South,8,36.09,288.72,0.0,288.72
+SALE_000523,2023-05-10,Customer_067,Monitor,Electronics,Central,5,1833.41,9167.05,0.0,9167.05
+SALE_000524,2023-05-28,Customer_029,Webcam,Accessories,South,8,69.33,554.64,0.0,554.64
+SALE_000525,2023-11-18,Customer_092,Mouse,Accessories,West,9,126.94,1142.46,0.0,1142.46
+SALE_000526,2023-06-30,Customer_023,Laptop,Electronics,East,5,698.92,3494.6,149.43,3345.17
+SALE_000527,2024-03-24,Customer_021,Power Supply,Components,East,8,170.11,1360.88,0.0,1360.88
+SALE_000528,2024-08-15,Customer_051,Keyboard,Accessories,North,2,147.39,294.78,0.0,294.78
+SALE_000529,2023-12-04,Customer_021,Router,Networking,North,3,53.84,161.52,22.32,139.2
+SALE_000530,2023-03-12,Customer_029,Motherboard,Components,South,2,77.55,155.1,0.0,155.1
+SALE_000531,2024-04-05,Customer_081,Mouse,Accessories,South,6,121.2,727.2,0.0,727.2
+SALE_000532,2023-03-31,Customer_079,Mouse,Accessories,East,9,84.45,760.05,0.0,760.05
+SALE_000533,2024-04-21,Customer_043,RAM,Components,Central,5,343.53,1717.65,0.0,1717.65
+SALE_000534,2023-06-16,Customer_041,Tablet,Electronics,Central,9,1087.46,9787.14,0.0,9787.14
+SALE_000535,2023-01-04,Customer_038,RAM,Components,South,1,334.22,334.22,0.0,334.22
+SALE_000536,2023-06-25,Customer_093,Printer,Office,West,8,142.44,1139.52,0.0,1139.52
+SALE_000537,2023-08-25,Customer_055,Tablet,Electronics,East,10,1589.73,15897.3,0.0,15897.3
+SALE_000538,2024-10-30,Customer_059,USB Drive,Storage,East,10,80.81,808.1,0.0,808.1
+SALE_000539,2024-01-25,Customer_077,Smartphone,Electronics,East,3,507.07,1521.21,0.0,1521.21
+SALE_000540,2024-06-11,Customer_030,Webcam,Accessories,Central,7,61.23,428.61,0.0,428.61
+SALE_000541,2023-01-24,Customer_090,Power Supply,Components,South,4,258.22,1032.88,0.0,1032.88
+SALE_000542,2024-01-22,Customer_017,Motherboard,Components,Central,5,219.22,1096.1,104.42,991.68
+SALE_000543,2024-11-30,Customer_030,Keyboard,Accessories,Central,5,127.87,639.35,0.0,639.35
+SALE_000544,2024-08-22,Customer_043,Tablet,Electronics,West,3,968.52,2905.56,0.0,2905.56
+SALE_000545,2024-11-11,Customer_011,SSD,Storage,South,3,52.06,156.18,0.0,156.18
+SALE_000546,2024-04-16,Customer_011,Router,Networking,East,10,114.81,1148.1,0.0,1148.1
+SALE_000547,2023-08-03,Customer_078,RAM,Components,North,4,392.72,1570.88,0.0,1570.88
+SALE_000548,2023-07-15,Customer_078,Monitor,Electronics,South,9,1567.58,14108.22,1935.35,12172.87
+SALE_000549,2024-12-08,Customer_083,Power Supply,Components,East,5,107.61,538.05,0.0,538.05
+SALE_000550,2023-05-02,Customer_055,Printer,Office,Central,3,340.27,1020.81,0.0,1020.81
+SALE_000551,2023-08-25,Customer_038,Case,Components,Central,5,85.95,429.75,0.0,429.75
+SALE_000552,2024-08-03,Customer_013,Mouse,Accessories,East,4,141.0,564.0,0.0,564.0
+SALE_000553,2024-04-24,Customer_068,Case,Components,East,2,142.19,284.38,5.2,279.18
+SALE_000554,2023-10-14,Customer_011,Monitor,Electronics,East,8,1701.26,13610.08,0.0,13610.08
+SALE_000555,2023-06-12,Customer_079,USB Drive,Storage,Central,5,209.63,1048.15,0.0,1048.15
+SALE_000556,2024-06-21,Customer_022,Headphones,Audio,West,4,305.1,1220.4,39.05,1181.35
+SALE_000557,2024-05-21,Customer_098,Keyboard,Accessories,South,4,90.26,361.04,0.0,361.04
+SALE_000558,2024-08-29,Customer_038,Smartphone,Electronics,East,1,914.87,914.87,0.0,914.87
+SALE_000559,2024-07-18,Customer_051,Mouse,Accessories,West,5,144.53,722.65,0.0,722.65
+SALE_000560,2024-12-17,Customer_063,Motherboard,Components,Central,7,427.63,2993.41,0.0,2993.41
+SALE_000561,2024-11-21,Customer_064,Mouse,Accessories,South,10,119.74,1197.4,0.0,1197.4
+SALE_000562,2023-12-27,Customer_082,Tablet,Electronics,West,9,1990.44,17913.96,0.0,17913.96
+SALE_000563,2023-10-24,Customer_004,Mouse,Accessories,North,9,131.78,1186.02,0.0,1186.02
+SALE_000564,2023-05-25,Customer_046,SSD,Storage,South,6,283.42,1700.52,0.0,1700.52
+SALE_000565,2024-09-23,Customer_047,Monitor,Electronics,North,1,578.46,578.46,71.11,507.35
+SALE_000566,2024-07-01,Customer_095,Smartphone,Electronics,East,4,1900.71,7602.84,0.0,7602.84
+SALE_000567,2023-01-02,Customer_091,Keyboard,Accessories,North,3,104.71,314.13,0.0,314.13
+SALE_000568,2023-07-01,Customer_091,SSD,Storage,West,7,66.97,468.79,0.0,468.79
+SALE_000569,2023-12-26,Customer_091,Webcam,Accessories,Central,5,155.77,778.85,0.0,778.85
+SALE_000570,2024-05-23,Customer_064,SSD,Storage,Central,9,165.33,1487.97,0.0,1487.97
+SALE_000571,2023-12-18,Customer_011,RAM,Components,South,4,104.88,419.52,0.0,419.52
+SALE_000572,2023-01-29,Customer_096,RAM,Components,Central,3,151.14,453.42,0.0,453.42
+SALE_000573,2024-01-14,Customer_065,Graphics Card,Components,East,9,165.42,1488.78,0.0,1488.78
+SALE_000574,2024-03-23,Customer_080,Mouse,Accessories,Central,1,19.96,19.96,5.76,14.2
+SALE_000575,2024-01-27,Customer_016,Webcam,Accessories,South,6,169.69,1018.14,0.0,1018.14
+SALE_000576,2023-11-01,Customer_085,Router,Networking,South,2,161.79,323.58,55.98,267.6
+SALE_000577,2024-04-05,Customer_079,Router,Networking,East,10,32.07,320.7,0.0,320.7
+SALE_000578,2023-05-30,Customer_081,Mouse,Accessories,North,3,19.23,57.69,0.0,57.69
+SALE_000579,2024-02-18,Customer_028,Graphics Card,Components,West,6,109.6,657.6,19.87,637.73
+SALE_000580,2024-08-19,Customer_018,USB Drive,Storage,South,4,82.98,331.92,0.0,331.92
+SALE_000581,2024-10-05,Customer_058,Mouse,Accessories,South,9,62.67,564.03,0.0,564.03
+SALE_000582,2024-06-11,Customer_036,Graphics Card,Components,West,9,306.06,2754.54,0.0,2754.54
+SALE_000583,2024-10-07,Customer_080,Case,Components,West,6,86.19,517.14,0.0,517.14
+SALE_000584,2024-10-09,Customer_004,Graphics Card,Components,South,1,334.38,334.38,35.8,298.58
+SALE_000585,2024-10-15,Customer_031,Power Supply,Components,Central,10,104.66,1046.6,0.0,1046.6
+SALE_000586,2023-09-01,Customer_088,SSD,Storage,West,10,54.53,545.3,0.0,545.3
+SALE_000587,2024-03-18,Customer_062,Laptop,Electronics,West,4,1369.31,5477.24,448.01,5029.23
+SALE_000588,2024-11-12,Customer_074,RAM,Components,South,8,114.03,912.24,0.0,912.24
+SALE_000589,2023-11-08,Customer_075,Router,Networking,Central,4,31.19,124.76,0.0,124.76
+SALE_000590,2023-06-09,Customer_038,Mouse,Accessories,Central,6,47.53,285.18,0.0,285.18
+SALE_000591,2024-01-12,Customer_039,Smartphone,Electronics,South,1,1666.02,1666.02,0.0,1666.02
+SALE_000592,2023-12-22,Customer_067,Keyboard,Accessories,Central,7,117.21,820.47,15.31,805.16
+SALE_000593,2023-02-08,Customer_086,Headphones,Audio,Central,6,206.17,1237.02,234.17,1002.85
+SALE_000594,2024-07-23,Customer_041,External HDD,Storage,North,5,216.3,1081.5,0.0,1081.5
+SALE_000595,2024-04-23,Customer_018,External HDD,Storage,East,10,163.94,1639.4,0.0,1639.4
+SALE_000596,2024-03-28,Customer_027,SSD,Storage,South,10,181.34,1813.4,0.0,1813.4
+SALE_000597,2023-03-29,Customer_062,Router,Networking,North,1,121.28,121.28,0.0,121.28
+SALE_000598,2024-11-06,Customer_014,Monitor,Electronics,East,4,1320.69,5282.76,0.0,5282.76
+SALE_000599,2024-03-28,Customer_050,RAM,Components,East,4,325.31,1301.24,139.11,1162.13
+SALE_000600,2023-09-27,Customer_065,Laptop,Electronics,East,6,444.23,2665.38,0.0,2665.38
+SALE_000601,2023-08-21,Customer_097,Monitor,Electronics,West,7,763.7,5345.9,0.0,5345.9
+SALE_000602,2024-09-12,Customer_077,Webcam,Accessories,West,10,100.49,1004.9,0.0,1004.9
+SALE_000603,2024-12-04,Customer_018,Motherboard,Components,Central,1,153.83,153.83,0.0,153.83
+SALE_000604,2024-02-03,Customer_083,Tablet,Electronics,North,6,1726.17,10357.02,0.0,10357.02
+SALE_000605,2023-06-24,Customer_098,Smartphone,Electronics,South,5,951.75,4758.75,0.0,4758.75
+SALE_000606,2024-03-19,Customer_006,Laptop,Electronics,East,5,1431.12,7155.6,2123.94,5031.66
+SALE_000607,2024-01-19,Customer_007,Webcam,Accessories,Central,10,111.16,1111.6,0.0,1111.6
+SALE_000608,2023-09-14,Customer_010,Webcam,Accessories,South,2,77.81,155.62,31.87,123.75
+SALE_000609,2023-01-30,Customer_089,Monitor,Electronics,South,2,1458.54,2917.08,238.64,2678.44
+SALE_000610,2024-12-04,Customer_061,Smartphone,Electronics,East,9,1483.77,13353.93,0.0,13353.93
+SALE_000611,2023-02-18,Customer_023,Laptop,Electronics,East,4,1014.57,4058.28,0.0,4058.28
+SALE_000612,2024-12-26,Customer_050,Monitor,Electronics,West,8,1214.72,9717.76,2251.04,7466.72
+SALE_000613,2024-05-08,Customer_013,Printer,Office,South,6,263.18,1579.08,0.0,1579.08
+SALE_000614,2024-10-31,Customer_026,Router,Networking,Central,4,87.52,350.08,0.0,350.08
+SALE_000615,2023-10-21,Customer_059,Printer,Office,North,6,143.24,859.44,0.0,859.44
+SALE_000616,2024-12-25,Customer_034,Webcam,Accessories,East,8,96.09,768.72,0.0,768.72
+SALE_000617,2024-02-23,Customer_084,Tablet,Electronics,West,7,451.99,3163.93,0.0,3163.93
+SALE_000618,2023-03-12,Customer_055,Webcam,Accessories,Central,7,38.74,271.18,0.0,271.18
+SALE_000619,2023-12-08,Customer_036,Router,Networking,South,2,65.34,130.68,6.91,123.77
+SALE_000620,2024-08-22,Customer_056,Smartphone,Electronics,North,1,773.43,773.43,0.0,773.43
+SALE_000621,2023-08-11,Customer_006,RAM,Components,East,5,134.49,672.45,0.0,672.45
+SALE_000622,2023-06-29,Customer_002,Printer,Office,Central,1,120.95,120.95,0.0,120.95
+SALE_000623,2023-08-20,Customer_053,Case,Components,Central,5,95.45,477.25,80.84,396.41
+SALE_000624,2024-02-02,Customer_080,Tablet,Electronics,North,4,1255.26,5021.04,0.0,5021.04
+SALE_000625,2023-11-30,Customer_040,External HDD,Storage,Central,2,73.56,147.12,0.0,147.12
+SALE_000626,2023-01-06,Customer_033,External HDD,Storage,North,6,270.49,1622.94,0.0,1622.94
+SALE_000627,2023-12-20,Customer_078,Smartphone,Electronics,Central,2,920.33,1840.66,0.0,1840.66
+SALE_000628,2024-12-20,Customer_037,Webcam,Accessories,West,1,87.15,87.15,12.87,74.28
+SALE_000629,2024-10-17,Customer_090,Power Supply,Components,South,3,108.15,324.45,0.0,324.45
+SALE_000630,2024-09-15,Customer_092,Router,Networking,West,5,110.12,550.6,0.0,550.6
+SALE_000631,2024-06-03,Customer_005,SSD,Storage,North,5,145.38,726.9,0.0,726.9
+SALE_000632,2023-04-15,Customer_029,Power Supply,Components,North,8,384.28,3074.24,272.45,2801.79
+SALE_000633,2023-06-30,Customer_046,Tablet,Electronics,East,1,1728.57,1728.57,0.0,1728.57
+SALE_000634,2024-02-19,Customer_028,Graphics Card,Components,Central,5,321.69,1608.45,0.0,1608.45
+SALE_000635,2023-10-22,Customer_074,Graphics Card,Components,South,7,220.93,1546.51,0.0,1546.51
+SALE_000636,2024-12-26,Customer_019,Router,Networking,South,5,49.02,245.1,0.0,245.1
+SALE_000637,2024-09-02,Customer_096,Mouse,Accessories,East,10,35.39,353.9,0.0,353.9
+SALE_000638,2024-02-09,Customer_030,Mouse,Accessories,Central,3,160.05,480.15,0.0,480.15
+SALE_000639,2024-04-19,Customer_086,RAM,Components,South,2,175.18,350.36,0.0,350.36
+SALE_000640,2024-12-11,Customer_078,Mouse,Accessories,East,3,124.64,373.92,0.0,373.92
+SALE_000641,2024-09-05,Customer_060,Router,Networking,East,8,95.11,760.88,0.0,760.88
+SALE_000642,2024-02-04,Customer_054,Monitor,Electronics,Central,7,1641.13,11487.91,0.0,11487.91
+SALE_000643,2023-07-06,Customer_084,Router,Networking,South,7,98.2,687.4,0.0,687.4
+SALE_000644,2023-05-02,Customer_031,Monitor,Electronics,South,10,987.85,9878.5,0.0,9878.5
+SALE_000645,2024-10-10,Customer_096,Graphics Card,Components,West,2,296.7,593.4,55.84,537.56
+SALE_000646,2024-06-29,Customer_020,Tablet,Electronics,South,2,459.15,918.3,0.0,918.3
+SALE_000647,2023-12-06,Customer_030,Graphics Card,Components,South,9,185.52,1669.68,0.0,1669.68
+SALE_000648,2023-06-23,Customer_081,SSD,Storage,North,5,159.83,799.15,0.0,799.15
+SALE_000649,2024-06-26,Customer_069,Power Supply,Components,South,4,352.95,1411.8,0.0,1411.8
+SALE_000650,2023-01-26,Customer_054,RAM,Components,South,8,197.87,1582.96,0.0,1582.96
+SALE_000651,2023-11-12,Customer_099,Router,Networking,Central,6,123.0,738.0,0.0,738.0
+SALE_000652,2024-03-23,Customer_094,Power Supply,Components,Central,7,128.65,900.55,0.0,900.55
+SALE_000653,2024-03-04,Customer_035,Motherboard,Components,North,2,123.2,246.4,0.0,246.4
+SALE_000654,2024-08-18,Customer_080,Laptop,Electronics,South,7,334.18,2339.26,0.0,2339.26
+SALE_000655,2024-06-13,Customer_040,Headphones,Audio,North,8,185.9,1487.2,187.86,1299.34
+SALE_000656,2023-02-15,Customer_043,Printer,Office,North,10,248.58,2485.8,0.0,2485.8
+SALE_000657,2024-08-20,Customer_018,Printer,Office,North,10,364.38,3643.8,0.0,3643.8
+SALE_000658,2024-03-06,Customer_008,Motherboard,Components,South,6,277.78,1666.68,0.0,1666.68
+SALE_000659,2023-11-02,Customer_033,Tablet,Electronics,South,1,925.09,925.09,275.07,650.02
+SALE_000660,2024-11-28,Customer_026,USB Drive,Storage,North,5,141.37,706.85,0.0,706.85
+SALE_000661,2023-01-28,Customer_039,Mouse,Accessories,South,8,93.35,746.8,156.34,590.46
+SALE_000662,2023-12-02,Customer_066,Mouse,Accessories,South,6,79.68,478.08,0.0,478.08
+SALE_000663,2023-11-08,Customer_040,Laptop,Electronics,Central,3,1411.37,4234.11,0.0,4234.11
+SALE_000664,2024-01-08,Customer_083,Case,Components,East,6,302.7,1816.2,0.0,1816.2
+SALE_000665,2023-07-15,Customer_077,Smartphone,Electronics,Central,2,1229.17,2458.34,458.65,1999.69
+SALE_000666,2023-01-11,Customer_078,Mouse,Accessories,Central,5,102.48,512.4,0.0,512.4
+SALE_000667,2023-04-17,Customer_031,Tablet,Electronics,North,1,1165.32,1165.32,0.0,1165.32
+SALE_000668,2024-04-04,Customer_079,RAM,Components,East,3,181.92,545.76,0.0,545.76
+SALE_000669,2024-03-21,Customer_076,Printer,Office,South,5,316.15,1580.75,0.0,1580.75
+SALE_000670,2023-07-08,Customer_092,Webcam,Accessories,West,10,112.47,1124.7,0.0,1124.7
+SALE_000671,2024-08-09,Customer_011,USB Drive,Storage,West,4,173.69,694.76,0.0,694.76
+SALE_000672,2024-11-12,Customer_027,Motherboard,Components,Central,1,102.12,102.12,0.0,102.12
+SALE_000673,2023-05-22,Customer_087,External HDD,Storage,South,7,166.65,1166.55,0.0,1166.55
+SALE_000674,2023-11-26,Customer_003,Printer,Office,North,6,483.48,2900.88,0.0,2900.88
+SALE_000675,2024-06-04,Customer_013,SSD,Storage,Central,1,117.2,117.2,15.97,101.23
+SALE_000676,2023-12-19,Customer_100,Headphones,Audio,West,7,190.09,1330.63,22.86,1307.77
+SALE_000677,2023-08-13,Customer_031,Keyboard,Accessories,West,8,105.86,846.88,0.0,846.88
+SALE_000678,2023-12-07,Customer_026,Mouse,Accessories,South,7,44.39,310.73,0.0,310.73
+SALE_000679,2024-03-27,Customer_063,Webcam,Accessories,West,4,52.32,209.28,0.0,209.28
+SALE_000680,2024-01-11,Customer_098,Case,Components,East,3,129.2,387.6,0.0,387.6
+SALE_000681,2024-12-19,Customer_088,Monitor,Electronics,North,6,978.02,5868.12,0.0,5868.12
+SALE_000682,2023-01-25,Customer_045,RAM,Components,West,8,117.27,938.16,0.0,938.16
+SALE_000683,2023-10-06,Customer_016,Power Supply,Components,West,5,318.37,1591.85,0.0,1591.85
+SALE_000684,2023-04-10,Customer_031,Case,Components,East,9,273.12,2458.08,680.65,1777.43
+SALE_000685,2024-04-24,Customer_023,Printer,Office,East,6,312.49,1874.94,0.0,1874.94
+SALE_000686,2024-08-21,Customer_090,Motherboard,Components,North,4,246.16,984.64,0.0,984.64
+SALE_000687,2023-05-27,Customer_094,Motherboard,Components,West,5,190.31,951.55,0.0,951.55
+SALE_000688,2023-04-11,Customer_100,Case,Components,North,3,291.16,873.48,60.16,813.32
+SALE_000689,2023-07-29,Customer_054,Case,Components,North,7,352.64,2468.48,0.0,2468.48
+SALE_000690,2024-09-16,Customer_022,Case,Components,South,10,233.87,2338.7,402.77,1935.93
+SALE_000691,2024-04-14,Customer_009,RAM,Components,East,9,247.94,2231.46,0.0,2231.46
+SALE_000692,2024-05-02,Customer_022,Mouse,Accessories,South,10,160.16,1601.6,0.0,1601.6
+SALE_000693,2023-11-23,Customer_017,Motherboard,Components,North,9,296.88,2671.92,0.0,2671.92
+SALE_000694,2023-08-14,Customer_038,Case,Components,Central,1,78.73,78.73,22.02,56.71
+SALE_000695,2023-02-25,Customer_066,Case,Components,Central,7,252.62,1768.34,0.0,1768.34
+SALE_000696,2023-04-07,Customer_034,Headphones,Audio,North,2,219.18,438.36,0.0,438.36
+SALE_000697,2023-06-09,Customer_091,USB Drive,Storage,East,7,72.15,505.05,0.0,505.05
+SALE_000698,2023-08-20,Customer_052,Graphics Card,Components,Central,5,262.99,1314.95,0.0,1314.95
+SALE_000699,2024-07-26,Customer_087,Mouse,Accessories,Central,8,26.55,212.4,58.59,153.81
+SALE_000700,2024-09-08,Customer_045,Headphones,Audio,South,4,159.12,636.48,165.41,471.07
+SALE_000701,2024-07-08,Customer_096,Router,Networking,West,3,96.99,290.97,0.0,290.97
+SALE_000702,2024-11-16,Customer_065,Headphones,Audio,East,5,254.49,1272.45,0.0,1272.45
+SALE_000703,2023-03-03,Customer_035,Router,Networking,Central,1,60.9,60.9,0.0,60.9
+SALE_000704,2024-05-02,Customer_046,Motherboard,Components,South,6,250.36,1502.16,0.0,1502.16
+SALE_000705,2024-05-14,Customer_091,Power Supply,Components,West,7,65.15,456.05,0.0,456.05
+SALE_000706,2024-10-22,Customer_054,Mouse,Accessories,Central,4,102.3,409.2,93.07,316.13
+SALE_000707,2023-04-28,Customer_068,Webcam,Accessories,South,3,121.24,363.72,32.79,330.93
+SALE_000708,2024-01-27,Customer_051,USB Drive,Storage,South,5,93.22,466.1,0.0,466.1
+SALE_000709,2023-08-25,Customer_082,Monitor,Electronics,South,7,1425.32,9977.24,0.0,9977.24
+SALE_000710,2023-05-06,Customer_016,Graphics Card,Components,East,9,119.6,1076.4,0.0,1076.4
+SALE_000711,2024-07-01,Customer_012,Graphics Card,Components,Central,1,187.93,187.93,0.0,187.93
+SALE_000712,2023-10-24,Customer_013,Webcam,Accessories,North,9,127.66,1148.94,0.0,1148.94
+SALE_000713,2024-09-10,Customer_097,Printer,Office,Central,5,308.1,1540.5,0.0,1540.5
+SALE_000714,2024-04-03,Customer_026,Graphics Card,Components,South,1,235.17,235.17,0.0,235.17
+SALE_000715,2023-06-05,Customer_022,Laptop,Electronics,West,6,563.43,3380.58,0.0,3380.58
+SALE_000716,2023-03-14,Customer_013,Case,Components,Central,5,139.11,695.55,0.0,695.55
+SALE_000717,2023-01-05,Customer_100,Monitor,Electronics,East,1,1311.85,1311.85,0.0,1311.85
+SALE_000718,2024-05-05,Customer_088,Graphics Card,Components,West,4,378.63,1514.52,0.0,1514.52
+SALE_000719,2024-03-23,Customer_040,Motherboard,Components,South,7,364.08,2548.56,0.0,2548.56
+SALE_000720,2024-04-29,Customer_098,Smartphone,Electronics,South,7,1653.68,11575.76,0.0,11575.76
+SALE_000721,2023-04-01,Customer_061,Headphones,Audio,Central,3,124.77,374.31,0.0,374.31
+SALE_000722,2024-03-26,Customer_062,Keyboard,Accessories,Central,1,107.58,107.58,0.0,107.58
+SALE_000723,2024-09-13,Customer_037,Graphics Card,Components,East,9,200.57,1805.13,0.0,1805.13
+SALE_000724,2024-01-08,Customer_095,USB Drive,Storage,South,7,184.6,1292.2,0.0,1292.2
+SALE_000725,2024-09-07,Customer_053,RAM,Components,North,7,111.77,782.39,0.0,782.39
+SALE_000726,2023-05-15,Customer_009,SSD,Storage,West,8,95.56,764.48,0.0,764.48
+SALE_000727,2023-11-28,Customer_042,Mouse,Accessories,South,1,83.31,83.31,0.0,83.31
+SALE_000728,2023-07-13,Customer_079,Mouse,Accessories,North,3,154.44,463.32,0.0,463.32
+SALE_000729,2024-03-05,Customer_085,Mouse,Accessories,East,3,64.57,193.71,0.24,193.47
+SALE_000730,2024-01-15,Customer_059,Keyboard,Accessories,North,10,118.54,1185.4,0.0,1185.4
+SALE_000731,2024-05-02,Customer_057,Printer,Office,West,2,545.91,1091.82,0.0,1091.82
+SALE_000732,2024-11-08,Customer_040,Tablet,Electronics,South,6,1112.59,6675.54,0.0,6675.54
+SALE_000733,2024-05-18,Customer_092,Power Supply,Components,South,6,217.49,1304.94,0.0,1304.94
+SALE_000734,2023-04-02,Customer_024,Power Supply,Components,North,5,369.5,1847.5,0.0,1847.5
+SALE_000735,2024-11-26,Customer_066,Graphics Card,Components,North,1,189.87,189.87,0.0,189.87
+SALE_000736,2023-05-18,Customer_026,Keyboard,Accessories,North,2,97.48,194.96,0.0,194.96
+SALE_000737,2023-05-16,Customer_034,SSD,Storage,North,1,100.2,100.2,0.0,100.2
+SALE_000738,2024-12-29,Customer_040,External HDD,Storage,West,5,44.96,224.8,0.0,224.8
+SALE_000739,2024-01-15,Customer_088,Power Supply,Components,Central,3,114.19,342.57,0.0,342.57
+SALE_000740,2024-04-22,Customer_050,Keyboard,Accessories,West,3,160.48,481.44,0.0,481.44
+SALE_000741,2024-08-11,Customer_029,Graphics Card,Components,North,9,148.64,1337.76,0.0,1337.76
+SALE_000742,2024-08-27,Customer_045,External HDD,Storage,Central,8,44.76,358.08,0.0,358.08
+SALE_000743,2024-09-02,Customer_046,RAM,Components,Central,5,224.19,1120.95,0.0,1120.95
+SALE_000744,2024-04-30,Customer_089,Tablet,Electronics,South,1,1393.62,1393.62,0.0,1393.62
+SALE_000745,2024-03-11,Customer_009,USB Drive,Storage,West,7,243.42,1703.94,0.0,1703.94
+SALE_000746,2024-11-12,Customer_038,Laptop,Electronics,North,4,985.45,3941.8,0.0,3941.8
+SALE_000747,2023-10-18,Customer_018,Printer,Office,Central,6,418.08,2508.48,0.0,2508.48
+SALE_000748,2024-03-22,Customer_009,SSD,Storage,North,10,209.38,2093.8,0.0,2093.8
+SALE_000749,2023-05-25,Customer_065,Webcam,Accessories,South,7,61.24,428.68,0.0,428.68
+SALE_000750,2023-12-03,Customer_046,Keyboard,Accessories,Central,5,108.24,541.2,0.0,541.2
+SALE_000751,2023-10-04,Customer_093,RAM,Components,South,2,153.53,307.06,0.0,307.06
+SALE_000752,2023-04-08,Customer_079,Monitor,Electronics,North,2,1850.44,3700.88,0.0,3700.88
+SALE_000753,2024-01-20,Customer_043,Motherboard,Components,South,1,195.5,195.5,0.0,195.5
+SALE_000754,2024-09-17,Customer_036,Smartphone,Electronics,South,3,425.79,1277.37,0.0,1277.37
+SALE_000755,2024-08-27,Customer_025,Router,Networking,North,9,178.32,1604.88,0.0,1604.88
+SALE_000756,2023-04-12,Customer_043,Power Supply,Components,East,7,361.49,2530.43,16.9,2513.53
+SALE_000757,2024-11-21,Customer_051,Router,Networking,South,9,74.33,668.97,0.0,668.97
+SALE_000758,2023-05-06,Customer_068,USB Drive,Storage,Central,4,172.08,688.32,0.0,688.32
+SALE_000759,2023-02-26,Customer_039,Smartphone,Electronics,East,9,1412.63,12713.67,0.0,12713.67
+SALE_000760,2024-12-06,Customer_037,Monitor,Electronics,North,4,1066.84,4267.36,791.21,3476.15
+SALE_000761,2024-01-25,Customer_081,External HDD,Storage,West,5,119.94,599.7,0.0,599.7
+SALE_000762,2023-02-28,Customer_055,USB Drive,Storage,North,7,206.89,1448.23,0.0,1448.23
+SALE_000763,2023-01-15,Customer_092,Motherboard,Components,Central,10,347.91,3479.1,0.0,3479.1
+SALE_000764,2024-12-27,Customer_033,USB Drive,Storage,Central,9,126.33,1136.97,126.26,1010.71
+SALE_000765,2023-09-26,Customer_021,Power Supply,Components,West,2,160.55,321.1,0.53,320.57
+SALE_000766,2023-01-18,Customer_017,Case,Components,Central,3,149.75,449.25,0.0,449.25
+SALE_000767,2023-05-06,Customer_005,Router,Networking,Central,10,31.5,315.0,0.0,315.0
+SALE_000768,2024-07-09,Customer_090,Graphics Card,Components,South,7,46.21,323.47,62.0,261.47
+SALE_000769,2023-12-12,Customer_028,Router,Networking,South,6,129.54,777.24,0.0,777.24
+SALE_000770,2024-06-14,Customer_043,Webcam,Accessories,Central,8,50.39,403.12,0.0,403.12
+SALE_000771,2024-07-25,Customer_099,Printer,Office,West,6,124.31,745.86,0.0,745.86
+SALE_000772,2024-01-29,Customer_071,Laptop,Electronics,East,9,973.45,8761.05,0.0,8761.05
+SALE_000773,2024-09-19,Customer_052,Monitor,Electronics,East,5,1043.99,5219.95,0.0,5219.95
+SALE_000774,2024-11-25,Customer_014,External HDD,Storage,West,10,128.46,1284.6,0.0,1284.6
+SALE_000775,2023-12-14,Customer_033,SSD,Storage,Central,8,212.05,1696.4,0.0,1696.4
+SALE_000776,2023-05-28,Customer_023,Power Supply,Components,South,2,235.58,471.16,0.0,471.16
+SALE_000777,2024-07-14,Customer_039,RAM,Components,South,1,355.56,355.56,12.99,342.57
+SALE_000778,2024-04-04,Customer_094,Router,Networking,West,8,167.3,1338.4,0.0,1338.4
+SALE_000779,2024-06-02,Customer_013,Smartphone,Electronics,Central,9,1044.02,9396.18,0.0,9396.18
+SALE_000780,2024-01-07,Customer_079,Laptop,Electronics,West,6,1347.21,8083.26,0.0,8083.26
+SALE_000781,2023-07-05,Customer_050,Webcam,Accessories,Central,3,38.9,116.7,0.0,116.7
+SALE_000782,2024-08-14,Customer_019,Smartphone,Electronics,East,9,669.9,6029.1,0.0,6029.1
+SALE_000783,2023-04-10,Customer_042,Graphics Card,Components,Central,2,384.39,768.78,0.0,768.78
+SALE_000784,2023-10-04,Customer_041,Graphics Card,Components,North,4,130.7,522.8,0.0,522.8
+SALE_000785,2023-06-08,Customer_005,Tablet,Electronics,South,3,724.66,2173.98,0.0,2173.98
+SALE_000786,2023-07-03,Customer_035,Smartphone,Electronics,West,9,287.34,2586.06,0.0,2586.06
+SALE_000787,2023-05-31,Customer_024,USB Drive,Storage,West,10,63.46,634.6,0.0,634.6
+SALE_000788,2023-05-23,Customer_001,Router,Networking,West,4,122.96,491.84,0.0,491.84
+SALE_000789,2023-09-27,Customer_089,Graphics Card,Components,East,6,375.74,2254.44,0.0,2254.44
+SALE_000790,2023-09-19,Customer_017,Graphics Card,Components,Central,4,284.27,1137.08,0.0,1137.08
+SALE_000791,2023-12-26,Customer_083,Headphones,Audio,North,4,65.41,261.64,0.0,261.64
+SALE_000792,2023-09-14,Customer_078,RAM,Components,East,1,162.46,162.46,0.0,162.46
+SALE_000793,2024-02-19,Customer_077,Power Supply,Components,Central,5,90.14,450.7,119.84,330.86
+SALE_000794,2024-04-16,Customer_004,SSD,Storage,West,8,142.96,1143.68,0.0,1143.68
+SALE_000795,2023-07-28,Customer_042,Graphics Card,Components,Central,2,348.17,696.34,0.0,696.34
+SALE_000796,2024-10-05,Customer_030,Monitor,Electronics,North,1,561.77,561.77,64.19,497.58
+SALE_000797,2024-03-12,Customer_049,SSD,Storage,West,10,67.23,672.3,0.0,672.3
+SALE_000798,2024-01-29,Customer_033,Keyboard,Accessories,South,1,110.33,110.33,0.0,110.33
+SALE_000799,2023-02-03,Customer_078,Printer,Office,East,8,197.87,1582.96,0.0,1582.96
+SALE_000800,2024-05-21,Customer_045,Tablet,Electronics,Central,8,637.3,5098.4,0.0,5098.4
+SALE_000801,2023-04-28,Customer_088,Smartphone,Electronics,Central,10,1472.7,14727.0,0.0,14727.0
+SALE_000802,2023-10-14,Customer_021,Laptop,Electronics,North,8,452.82,3622.56,127.54,3495.02
+SALE_000803,2023-10-27,Customer_062,Mouse,Accessories,West,6,84.0,504.0,0.0,504.0
+SALE_000804,2023-03-17,Customer_020,Smartphone,Electronics,East,4,733.07,2932.28,0.0,2932.28
+SALE_000805,2023-04-27,Customer_070,SSD,Storage,North,9,226.63,2039.67,0.0,2039.67
+SALE_000806,2023-06-14,Customer_084,Headphones,Audio,West,3,114.99,344.97,27.87,317.1
+SALE_000807,2024-01-17,Customer_051,External HDD,Storage,East,5,171.52,857.6,0.0,857.6
+SALE_000808,2024-12-19,Customer_012,SSD,Storage,West,1,218.54,218.54,0.0,218.54
+SALE_000809,2024-11-10,Customer_004,Laptop,Electronics,South,5,807.14,4035.7,0.0,4035.7
+SALE_000810,2024-04-27,Customer_030,SSD,Storage,Central,5,192.94,964.7,0.0,964.7
+SALE_000811,2024-05-10,Customer_037,USB Drive,Storage,North,3,149.68,449.04,62.41,386.63
+SALE_000812,2024-09-10,Customer_084,Headphones,Audio,West,4,210.09,840.36,0.0,840.36
+SALE_000813,2023-12-04,Customer_051,USB Drive,Storage,North,6,219.84,1319.04,0.0,1319.04
+SALE_000814,2023-08-15,Customer_047,Headphones,Audio,West,1,123.49,123.49,0.0,123.49
+SALE_000815,2023-12-29,Customer_040,Graphics Card,Components,West,10,196.53,1965.3,420.3,1545.0
+SALE_000816,2023-04-25,Customer_056,Case,Components,West,10,207.37,2073.7,0.0,2073.7
+SALE_000817,2023-11-09,Customer_058,Smartphone,Electronics,South,4,1815.66,7262.64,0.0,7262.64
+SALE_000818,2024-04-14,Customer_047,Headphones,Audio,South,8,238.81,1910.48,0.0,1910.48
+SALE_000819,2023-09-24,Customer_034,Monitor,Electronics,South,8,641.65,5133.2,0.0,5133.2
+SALE_000820,2023-03-15,Customer_027,SSD,Storage,South,8,118.44,947.52,0.0,947.52
+SALE_000821,2023-07-15,Customer_096,SSD,Storage,Central,10,126.28,1262.8,0.0,1262.8
+SALE_000822,2023-03-06,Customer_089,Mouse,Accessories,North,10,135.24,1352.4,0.0,1352.4
+SALE_000823,2023-11-27,Customer_009,Mouse,Accessories,North,9,86.38,777.42,0.0,777.42
+SALE_000824,2024-10-19,Customer_062,Motherboard,Components,South,5,206.1,1030.5,0.0,1030.5
+SALE_000825,2024-09-07,Customer_083,Keyboard,Accessories,West,5,39.93,199.65,0.0,199.65
+SALE_000826,2024-08-16,Customer_062,Graphics Card,Components,North,8,235.34,1882.72,78.39,1804.33
+SALE_000827,2023-03-23,Customer_066,SSD,Storage,South,4,234.54,938.16,0.0,938.16
+SALE_000828,2023-10-28,Customer_062,Laptop,Electronics,North,1,1184.47,1184.47,0.0,1184.47
+SALE_000829,2023-10-31,Customer_096,Keyboard,Accessories,North,6,97.54,585.24,0.0,585.24
+SALE_000830,2023-07-20,Customer_003,External HDD,Storage,North,2,115.17,230.34,14.91,215.43
+SALE_000831,2023-04-20,Customer_028,External HDD,Storage,Central,3,197.69,593.07,0.0,593.07
+SALE_000832,2023-09-18,Customer_083,Printer,Office,North,5,282.78,1413.9,0.0,1413.9
+SALE_000833,2023-03-09,Customer_047,Graphics Card,Components,West,3,140.09,420.27,0.0,420.27
+SALE_000834,2023-06-26,Customer_083,Laptop,Electronics,West,4,507.39,2029.56,0.0,2029.56
+SALE_000835,2024-08-24,Customer_086,Webcam,Accessories,East,6,120.94,725.64,0.0,725.64
+SALE_000836,2023-11-11,Customer_017,Motherboard,Components,West,2,192.77,385.54,0.0,385.54
+SALE_000837,2024-05-28,Customer_015,Printer,Office,West,4,448.28,1793.12,0.0,1793.12
+SALE_000838,2023-08-12,Customer_078,Router,Networking,North,9,183.63,1652.67,0.0,1652.67
+SALE_000839,2023-05-09,Customer_075,Mouse,Accessories,West,9,68.52,616.68,0.0,616.68
+SALE_000840,2023-02-24,Customer_056,Laptop,Electronics,Central,10,688.21,6882.1,0.0,6882.1
+SALE_000841,2023-06-23,Customer_052,Case,Components,West,1,107.5,107.5,0.0,107.5
+SALE_000842,2024-04-04,Customer_042,Tablet,Electronics,East,7,821.07,5747.49,1048.22,4699.27
+SALE_000843,2024-01-22,Customer_038,Mouse,Accessories,South,8,20.85,166.8,29.15,137.65
+SALE_000844,2024-12-08,Customer_078,Printer,Office,West,5,159.42,797.1,0.0,797.1
+SALE_000845,2023-01-28,Customer_039,Graphics Card,Components,North,10,344.59,3445.9,0.0,3445.9
+SALE_000846,2023-01-30,Customer_059,Graphics Card,Components,North,9,223.12,2008.08,305.26,1702.82
+SALE_000847,2024-06-02,Customer_099,Tablet,Electronics,Central,1,642.01,642.01,0.0,642.01
+SALE_000848,2024-05-28,Customer_070,Monitor,Electronics,Central,6,977.99,5867.94,0.0,5867.94
+SALE_000849,2024-04-29,Customer_033,Smartphone,Electronics,Central,1,932.84,932.84,0.0,932.84
+SALE_000850,2023-08-29,Customer_093,Case,Components,West,4,168.95,675.8,26.26,649.54
+SALE_000851,2023-01-17,Customer_020,Motherboard,Components,North,1,156.29,156.29,0.0,156.29
+SALE_000852,2023-04-26,Customer_089,Webcam,Accessories,North,9,109.02,981.18,0.0,981.18
+SALE_000853,2024-10-25,Customer_029,Webcam,Accessories,East,5,91.12,455.6,0.0,455.6
+SALE_000854,2023-12-07,Customer_058,Router,Networking,West,2,115.56,231.12,0.0,231.12
+SALE_000855,2023-01-28,Customer_049,Power Supply,Components,South,10,207.71,2077.1,543.47,1533.63
+SALE_000856,2023-01-19,Customer_041,Keyboard,Accessories,West,4,94.91,379.64,0.0,379.64
+SALE_000857,2024-12-02,Customer_029,Keyboard,Accessories,North,2,32.97,65.94,0.0,65.94
+SALE_000858,2024-03-02,Customer_048,Motherboard,Components,South,2,173.31,346.62,94.69,251.93
+SALE_000859,2024-05-30,Customer_030,Case,Components,West,6,403.22,2419.32,0.0,2419.32
+SALE_000860,2023-10-26,Customer_092,Power Supply,Components,West,6,61.25,367.5,0.0,367.5
+SALE_000861,2024-09-23,Customer_055,Keyboard,Accessories,Central,7,149.61,1047.27,143.62,903.65
+SALE_000862,2024-08-20,Customer_042,External HDD,Storage,East,6,65.41,392.46,90.92,301.54
+SALE_000863,2024-06-20,Customer_080,Tablet,Electronics,West,4,1921.71,7686.84,0.0,7686.84
+SALE_000864,2024-06-27,Customer_068,Smartphone,Electronics,East,10,492.87,4928.7,309.57,4619.13
+SALE_000865,2024-05-10,Customer_061,Power Supply,Components,North,9,308.37,2775.33,409.83,2365.5
+SALE_000866,2023-11-24,Customer_068,SSD,Storage,Central,5,236.59,1182.95,0.0,1182.95
+SALE_000867,2024-03-21,Customer_046,Keyboard,Accessories,Central,7,41.34,289.38,0.0,289.38
+SALE_000868,2023-01-17,Customer_079,Power Supply,Components,Central,2,255.94,511.88,0.0,511.88
+SALE_000869,2024-08-23,Customer_020,SSD,Storage,Central,4,200.61,802.44,0.0,802.44
+SALE_000870,2023-10-27,Customer_066,Motherboard,Components,South,4,110.93,443.72,0.0,443.72
+SALE_000871,2024-04-15,Customer_065,Graphics Card,Components,East,3,328.75,986.25,0.0,986.25
+SALE_000872,2024-01-27,Customer_027,Webcam,Accessories,West,3,31.56,94.68,0.0,94.68
+SALE_000873,2023-03-01,Customer_018,USB Drive,Storage,West,8,75.81,606.48,0.0,606.48
+SALE_000874,2024-05-18,Customer_085,Case,Components,West,4,256.54,1026.16,0.0,1026.16
+SALE_000875,2024-08-10,Customer_041,Mouse,Accessories,East,8,79.08,632.64,0.0,632.64
+SALE_000876,2024-03-06,Customer_081,Mouse,Accessories,East,9,58.31,524.79,154.0,370.79
+SALE_000877,2023-11-21,Customer_092,Laptop,Electronics,North,6,919.31,5515.86,1072.68,4443.18
+SALE_000878,2023-05-19,Customer_005,Laptop,Electronics,Central,7,742.22,5195.54,0.0,5195.54
+SALE_000879,2024-04-27,Customer_072,Webcam,Accessories,North,7,89.7,627.9,0.0,627.9
+SALE_000880,2023-03-27,Customer_040,Headphones,Audio,South,7,90.83,635.81,30.4,605.41
+SALE_000881,2023-07-02,Customer_098,Webcam,Accessories,Central,9,28.36,255.24,0.0,255.24
+SALE_000882,2023-03-05,Customer_023,External HDD,Storage,West,3,65.36,196.08,18.95,177.13
+SALE_000883,2023-11-28,Customer_007,Monitor,Electronics,West,7,1016.66,7116.62,0.0,7116.62
+SALE_000884,2024-03-19,Customer_079,RAM,Components,East,1,168.85,168.85,0.0,168.85
+SALE_000885,2023-09-16,Customer_040,Printer,Office,North,5,329.95,1649.75,0.0,1649.75
+SALE_000886,2024-09-02,Customer_068,Case,Components,South,6,229.62,1377.72,0.0,1377.72
+SALE_000887,2024-03-13,Customer_068,Mouse,Accessories,West,9,136.58,1229.22,0.0,1229.22
+SALE_000888,2024-08-30,Customer_037,Headphones,Audio,South,9,247.74,2229.66,491.3,1738.36
+SALE_000889,2023-08-24,Customer_001,Power Supply,Components,Central,7,364.44,2551.08,0.0,2551.08
+SALE_000890,2023-09-10,Customer_004,Router,Networking,North,5,50.21,251.05,0.0,251.05
+SALE_000891,2023-12-01,Customer_089,USB Drive,Storage,Central,8,251.09,2008.72,0.0,2008.72
+SALE_000892,2024-06-28,Customer_074,Router,Networking,West,3,65.11,195.33,0.0,195.33
+SALE_000893,2024-05-12,Customer_095,Monitor,Electronics,East,8,2248.79,17990.32,0.0,17990.32
+SALE_000894,2023-01-04,Customer_021,Router,Networking,East,8,159.03,1272.24,0.0,1272.24
+SALE_000895,2023-10-25,Customer_055,RAM,Components,Central,6,441.95,2651.7,0.0,2651.7
+SALE_000896,2024-09-27,Customer_046,Laptop,Electronics,North,10,1127.93,11279.3,0.0,11279.3
+SALE_000897,2024-08-13,Customer_095,Case,Components,North,7,327.42,2291.94,0.0,2291.94
+SALE_000898,2024-12-13,Customer_100,Headphones,Audio,North,3,138.21,414.63,0.0,414.63
+SALE_000899,2023-09-09,Customer_062,Monitor,Electronics,North,4,1446.28,5785.12,0.0,5785.12
+SALE_000900,2024-01-22,Customer_056,Graphics Card,Components,South,5,301.32,1506.6,443.84,1062.76
+SALE_000901,2024-04-11,Customer_027,Monitor,Electronics,South,2,827.3,1654.6,0.0,1654.6
+SALE_000902,2024-01-20,Customer_067,SSD,Storage,North,5,195.67,978.35,0.0,978.35
+SALE_000903,2023-11-23,Customer_032,Motherboard,Components,North,6,314.14,1884.84,533.25,1351.59
+SALE_000904,2024-05-17,Customer_033,Headphones,Audio,South,10,149.41,1494.1,0.0,1494.1
+SALE_000905,2024-08-16,Customer_035,Mouse,Accessories,South,4,102.5,410.0,65.03,344.97
+SALE_000906,2024-03-19,Customer_020,Router,Networking,East,9,89.07,801.63,0.0,801.63
+SALE_000907,2024-10-28,Customer_062,Motherboard,Components,East,8,160.02,1280.16,0.0,1280.16
+SALE_000908,2023-04-19,Customer_058,Case,Components,South,10,126.71,1267.1,0.0,1267.1
+SALE_000909,2024-04-17,Customer_038,Motherboard,Components,East,1,89.81,89.81,0.0,89.81
+SALE_000910,2024-08-01,Customer_073,SSD,Storage,North,5,105.69,528.45,0.0,528.45
+SALE_000911,2023-02-12,Customer_073,Motherboard,Components,South,9,202.87,1825.83,132.56,1693.27
+SALE_000912,2023-10-06,Customer_099,Motherboard,Components,East,8,233.41,1867.28,227.54,1639.74
+SALE_000913,2023-02-28,Customer_004,Keyboard,Accessories,North,4,147.15,588.6,0.0,588.6
+SALE_000914,2024-03-08,Customer_036,Mouse,Accessories,East,7,23.93,167.51,0.0,167.51
+SALE_000915,2023-06-24,Customer_042,Printer,Office,West,1,242.61,242.61,0.0,242.61
+SALE_000916,2024-01-27,Customer_046,Motherboard,Components,West,6,374.69,2248.14,379.81,1868.33
+SALE_000917,2023-02-22,Customer_042,SSD,Storage,North,9,77.97,701.73,12.47,689.26
+SALE_000918,2023-12-26,Customer_021,Headphones,Audio,South,6,49.97,299.82,0.0,299.82
+SALE_000919,2023-03-21,Customer_011,External HDD,Storage,Central,8,62.32,498.56,0.0,498.56
+SALE_000920,2023-08-19,Customer_037,Case,Components,West,2,146.68,293.36,0.0,293.36
+SALE_000921,2023-04-18,Customer_036,Case,Components,West,5,314.28,1571.4,223.14,1348.26
+SALE_000922,2024-08-18,Customer_097,Graphics Card,Components,West,3,302.39,907.17,0.0,907.17
+SALE_000923,2024-04-06,Customer_082,Mouse,Accessories,West,2,153.81,307.62,0.0,307.62
+SALE_000924,2023-08-12,Customer_093,SSD,Storage,North,9,148.91,1340.19,0.0,1340.19
+SALE_000925,2024-04-07,Customer_028,Router,Networking,West,6,174.56,1047.36,0.0,1047.36
+SALE_000926,2023-03-12,Customer_073,Printer,Office,Central,2,466.84,933.68,0.0,933.68
+SALE_000927,2024-10-31,Customer_062,Printer,Office,East,6,344.5,2067.0,0.0,2067.0
+SALE_000928,2023-01-10,Customer_028,Case,Components,East,2,323.4,646.8,0.0,646.8
+SALE_000929,2024-05-02,Customer_046,External HDD,Storage,East,3,215.74,647.22,0.0,647.22
+SALE_000930,2024-03-21,Customer_036,Graphics Card,Components,South,5,165.64,828.2,0.0,828.2
+SALE_000931,2023-02-13,Customer_010,Headphones,Audio,North,1,225.15,225.15,0.51,224.64
+SALE_000932,2023-05-07,Customer_097,Router,Networking,Central,2,53.4,106.8,4.81,101.99
+SALE_000933,2024-01-10,Customer_013,Webcam,Accessories,Central,5,75.12,375.6,0.0,375.6
+SALE_000934,2024-03-15,Customer_029,Webcam,Accessories,Central,8,60.25,482.0,8.65,473.35
+SALE_000935,2023-08-09,Customer_084,Smartphone,Electronics,South,10,668.24,6682.4,0.0,6682.4
+SALE_000936,2023-07-08,Customer_084,Monitor,Electronics,South,6,1165.61,6993.66,1038.59,5955.07
+SALE_000937,2024-02-06,Customer_089,Case,Components,South,9,338.2,3043.8,0.0,3043.8
+SALE_000938,2023-06-19,Customer_030,External HDD,Storage,West,5,118.08,590.4,0.0,590.4
+SALE_000939,2023-10-11,Customer_042,Mouse,Accessories,Central,10,19.36,193.6,0.0,193.6
+SALE_000940,2023-11-01,Customer_060,Tablet,Electronics,North,3,514.78,1544.34,21.5,1522.84
+SALE_000941,2024-04-22,Customer_032,Graphics Card,Components,East,6,70.65,423.9,0.0,423.9
+SALE_000942,2023-06-02,Customer_032,Power Supply,Components,East,5,419.54,2097.7,239.94,1857.76
+SALE_000943,2024-06-29,Customer_019,Webcam,Accessories,North,8,21.78,174.24,0.0,174.24
+SALE_000944,2023-12-25,Customer_041,Laptop,Electronics,West,6,630.87,3785.22,0.0,3785.22
+SALE_000945,2024-08-24,Customer_003,Printer,Office,East,1,319.85,319.85,0.0,319.85
+SALE_000946,2023-08-20,Customer_041,Keyboard,Accessories,East,10,92.63,926.3,0.0,926.3
+SALE_000947,2023-05-12,Customer_078,Printer,Office,East,9,345.06,3105.54,347.52,2758.02
+SALE_000948,2024-05-06,Customer_050,SSD,Storage,West,4,147.94,591.76,160.31,431.45
+SALE_000949,2023-02-04,Customer_004,Case,Components,West,1,243.84,243.84,44.11,199.73
+SALE_000950,2023-07-25,Customer_021,RAM,Components,North,8,202.56,1620.48,0.0,1620.48
+SALE_000951,2023-11-10,Customer_006,Monitor,Electronics,West,7,1439.04,10073.28,0.0,10073.28
+SALE_000952,2023-10-11,Customer_011,Monitor,Electronics,South,8,1512.96,12103.68,0.0,12103.68
+SALE_000953,2024-05-17,Customer_088,Smartphone,Electronics,East,3,1190.95,3572.85,0.0,3572.85
+SALE_000954,2023-01-27,Customer_014,Power Supply,Components,South,5,293.11,1465.55,0.0,1465.55
+SALE_000955,2024-10-23,Customer_025,Smartphone,Electronics,Central,3,1749.69,5249.07,0.0,5249.07
+SALE_000956,2024-07-03,Customer_022,Mouse,Accessories,North,3,45.04,135.12,0.0,135.12
+SALE_000957,2024-04-08,Customer_038,Webcam,Accessories,East,4,136.39,545.56,0.0,545.56
+SALE_000958,2023-09-17,Customer_035,Power Supply,Components,South,9,63.87,574.83,0.0,574.83
+SALE_000959,2024-07-25,Customer_041,Power Supply,Components,North,7,106.85,747.95,0.0,747.95
+SALE_000960,2023-05-17,Customer_090,USB Drive,Storage,South,6,109.86,659.16,0.0,659.16
+SALE_000961,2024-06-20,Customer_071,Motherboard,Components,West,7,303.36,2123.52,0.0,2123.52
+SALE_000962,2023-09-03,Customer_011,USB Drive,Storage,Central,5,99.97,499.85,0.0,499.85
+SALE_000963,2023-04-01,Customer_044,Router,Networking,Central,3,51.71,155.13,0.0,155.13
+SALE_000964,2023-03-12,Customer_062,Case,Components,North,2,205.68,411.36,0.0,411.36
+SALE_000965,2023-10-09,Customer_009,Keyboard,Accessories,East,10,118.01,1180.1,0.0,1180.1
+SALE_000966,2023-03-27,Customer_029,Webcam,Accessories,South,10,115.17,1151.7,0.0,1151.7
+SALE_000967,2023-07-24,Customer_077,Headphones,Audio,North,8,199.71,1597.68,0.0,1597.68
+SALE_000968,2024-04-19,Customer_061,Router,Networking,West,8,230.93,1847.44,18.96,1828.48
+SALE_000969,2024-09-16,Customer_086,Case,Components,North,8,339.29,2714.32,0.0,2714.32
+SALE_000970,2023-09-19,Customer_007,Motherboard,Components,Central,6,151.6,909.6,0.0,909.6
+SALE_000971,2023-09-19,Customer_001,Monitor,Electronics,North,2,1116.72,2233.44,0.0,2233.44
+SALE_000972,2023-07-07,Customer_018,Laptop,Electronics,North,8,748.97,5991.76,0.0,5991.76
+SALE_000973,2024-06-09,Customer_075,Monitor,Electronics,West,6,2141.26,12847.56,0.0,12847.56
+SALE_000974,2024-09-01,Customer_082,Monitor,Electronics,Central,10,1982.95,19829.5,0.0,19829.5
+SALE_000975,2023-04-06,Customer_050,Printer,Office,East,9,349.9,3149.1,0.0,3149.1
+SALE_000976,2023-08-20,Customer_024,Router,Networking,East,8,124.77,998.16,0.0,998.16
+SALE_000977,2024-01-04,Customer_084,Mouse,Accessories,Central,5,74.34,371.7,0.0,371.7
+SALE_000978,2023-01-31,Customer_015,Tablet,Electronics,East,7,818.62,5730.34,0.0,5730.34
+SALE_000979,2024-01-20,Customer_080,Tablet,Electronics,Central,2,852.85,1705.7,0.0,1705.7
+SALE_000980,2024-01-23,Customer_095,Monitor,Electronics,West,10,1809.42,18094.2,0.0,18094.2
+SALE_000981,2023-08-03,Customer_026,Motherboard,Components,Central,5,268.65,1343.25,0.0,1343.25
+SALE_000982,2024-11-23,Customer_053,Monitor,Electronics,North,7,1108.67,7760.69,15.2,7745.49
+SALE_000983,2024-09-13,Customer_082,Motherboard,Components,East,5,170.17,850.85,0.0,850.85
+SALE_000984,2024-09-16,Customer_066,Headphones,Audio,North,3,190.21,570.63,14.09,556.54
+SALE_000985,2023-02-20,Customer_053,Power Supply,Components,East,1,231.52,231.52,0.0,231.52
+SALE_000986,2024-04-05,Customer_080,Router,Networking,East,3,88.33,264.99,6.09,258.9
+SALE_000987,2024-12-12,Customer_029,Power Supply,Components,West,10,253.33,2533.3,0.0,2533.3
+SALE_000988,2024-10-21,Customer_004,Power Supply,Components,East,6,106.88,641.28,7.03,634.25
+SALE_000989,2023-09-21,Customer_097,Tablet,Electronics,East,10,526.54,5265.4,398.54,4866.86
+SALE_000990,2023-06-03,Customer_032,Webcam,Accessories,Central,5,69.5,347.5,0.0,347.5
+SALE_000991,2024-03-03,Customer_035,SSD,Storage,South,2,89.11,178.22,0.0,178.22
+SALE_000992,2023-12-21,Customer_017,Laptop,Electronics,Central,10,1231.56,12315.6,0.0,12315.6
+SALE_000993,2024-03-12,Customer_040,Smartphone,Electronics,South,2,1357.46,2714.92,0.0,2714.92
+SALE_000994,2024-09-26,Customer_027,Keyboard,Accessories,Central,3,39.5,118.5,0.0,118.5
+SALE_000995,2023-10-01,Customer_006,Tablet,Electronics,South,1,1141.22,1141.22,0.0,1141.22
+SALE_000996,2023-11-11,Customer_087,Headphones,Audio,East,7,71.98,503.86,0.0,503.86
+SALE_000997,2024-04-10,Customer_017,Headphones,Audio,South,1,172.7,172.7,21.37,151.33
+SALE_000998,2023-07-24,Customer_085,Graphics Card,Components,North,2,344.18,688.36,0.0,688.36
+SALE_000999,2024-10-12,Customer_029,Headphones,Audio,South,8,177.2,1417.6,0.0,1417.6
